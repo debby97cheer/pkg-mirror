@@ -1,27 +1,27 @@
 {
-    "versionName":  "6.4.2",
-    "versionCode":  248,
-    "tag":  "v6.4.2",
-    "publishedAt":  "2026-12-03T16:19:57+08:00",
-    "changelog":  "- 优化应用内更新与多线路加速校验\n- 常规体验改进与稳定性修复",
+    "versionName":  "6.4.3",
+    "versionCode":  249,
+    "tag":  "v6.4.3",
+    "publishedAt":  "2026-12-03T16:32:39+08:00",
+    "changelog":  "- 更新源切换至独立中性镜像仓\n- 常规体验改进与稳定性修复",
     "apks":  {
                  "arm64-v8a":  {
-                                   "file":  "app_v6.4.2_arm64-v8a.apk",
-                                   "url":  "https://github.com/debby97cheer/NextTV-dist/releases/download/v6.4.2/app_v6.4.2_arm64-v8a.apk",
+                                   "file":  "app_v6.4.3_arm64-v8a.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.4.3/app_v6.4.3_arm64-v8a.apk",
                                    "size":  31081593,
-                                   "sha256":  "5a0b305171cb6263a04cb28d8c726d395fbf40ce6d17d1fff0cd230fec721b2f"
+                                   "sha256":  "b68e18c36488a92543abffaefc65491c062d61bbf2e219910e328614a74e465f"
                                },
                  "armeabi-v7a":  {
-                                     "file":  "app_v6.4.2_armeabi-v7a.apk",
-                                     "url":  "https://github.com/debby97cheer/NextTV-dist/releases/download/v6.4.2/app_v6.4.2_armeabi-v7a.apk",
+                                     "file":  "app_v6.4.3_armeabi-v7a.apk",
+                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.4.3/app_v6.4.3_armeabi-v7a.apk",
                                      "size":  30676105,
-                                     "sha256":  "e4e8ed83cf3f4c5ad071dc8fb3ca9286c95083a180c3bf3d439fb10fdc4bb059"
+                                     "sha256":  "573ff969213a72b13cb9315c150027e02dfd7c4afcda4ef65b20a18829d94c09"
                                  },
                  "universal":  {
-                                   "file":  "app_v6.4.2_universal.apk",
-                                   "url":  "https://github.com/debby97cheer/NextTV-dist/releases/download/v6.4.2/app_v6.4.2_universal.apk",
+                                   "file":  "app_v6.4.3_universal.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.4.3/app_v6.4.3_universal.apk",
                                    "size":  47122175,
-                                   "sha256":  "86cb1c124fa22c3a9e306872fb27f2f97d3630f8d8ce10f6780de67c6fd25692"
+                                   "sha256":  "ce99e64ec43e35330d54605a1f54649c010cc3e720ceeeb987980d387b5dcdbf"
                                }
              }
 }
