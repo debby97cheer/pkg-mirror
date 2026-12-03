@@ -1,8 +1,8 @@
-# Artifact Mirror
+# pkg-mirror
 
-Static distribution index for personal utility builds.
+Static artifact mirror for personal utility packages.
 
-- `latest.json`: version metadata and SHA-256 checksums
-- Releases: prebuilt binaries archived by tag
+- `latest.json`: release index and SHA-256 digests
+- Releases: prebuilt binary packages tagged by version
 
-For private personal testing only. Do not redistribute.
+Personal use only.
