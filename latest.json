@@ -1,27 +1,27 @@
 {
-    "versionName":  "6.4.8",
-    "versionCode":  254,
-    "tag":  "v6.4.8",
-    "publishedAt":  "2026-12-04T14:07:53+08:00",
-    "changelog":  "- 新增实时字幕「AI 模型（OpenAI 兼容）」上下文翻译引擎，内置硅基流动混元翻译 7B、智谱 GLM-4-Flash（免费）、腾讯混元 hunyuan-lite（免费）、阿里百炼 qwen-turbo、DeepSeek 及自定义接口一键预设\n- 实时语音字幕支持前文滚动上下文记忆（0/2/3/5 句可调），优化日剧/美剧/动漫口语与粤语转普通话翻译准确度，支持单次测速与异常自动回退免费翻译\n- 包含 v6.4.7 红果短剧详情/选集与取流修复及在线更新实时镜像探测",
+    "versionName":  "6.4.9",
+    "versionCode":  255,
+    "tag":  "v6.4.9",
+    "publishedAt":  "2026-12-04T14:47:11+08:00",
+    "changelog":  "- 新增云端语音识别（OpenAI 兼容 /audio/transcriptions）：使用硅基流动 API 时自动免费启用 FunAudioLLM/SenseVoiceSmall（也支持手动切换星辰 XingChenASR-V3.2-Ultra 等），免下载免加载本地 70MB 识别包，0 延迟开启且准确率大幅提升\n- 修复点击「语音字幕」卡顿 1.5s（移除主线程哈希校验与模型加载，改为后台异步加载）及日语 Moonshine 超过 9.27s 报 ONNX BroadcastIterator 异常导致无字幕的问题（5.5s 能量谷点软切句）\n- 修复 Aniyomi（如 jav guru / s5.maxstream.org）多线路切换丢失各自 Referer/UA/Cookie 导致 HTTP 403，修正境外视频床代理分流与 403 诊断提示，并为硅基流动混合思考模型自动关闭思考链",
     "apks":  {
                  "arm64-v8a":  {
-                                   "file":  "app_v6.4.8_arm64-v8a.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.4.8/app_v6.4.8_arm64-v8a.apk",
-                                   "size":  30897273,
-                                   "sha256":  "ecc43f5c346633d608f192c4e2ba17156fc938622a6ca27a56b30632fbd34f49"
+                                   "file":  "app_v6.4.9_arm64-v8a.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.4.9/app_v6.4.9_arm64-v8a.apk",
+                                   "size":  30909561,
+                                   "sha256":  "15ed7d377bfef9ff51e7dd5cf3c5a78baf8fe7a5e1ac64cd71fc14b99e5c79a7"
                                },
                  "armeabi-v7a":  {
-                                     "file":  "app_v6.4.8_armeabi-v7a.apk",
-                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.4.8/app_v6.4.8_armeabi-v7a.apk",
-                                     "size":  30446729,
-                                     "sha256":  "120b12f99969b7f73f0ebf1f85e293ac490fae701352d6dd1f0f81af985b4483"
+                                     "file":  "app_v6.4.9_armeabi-v7a.apk",
+                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.4.9/app_v6.4.9_armeabi-v7a.apk",
+                                     "size":  30459017,
+                                     "sha256":  "2a467697c400f9cbbee449324bd1b29aa4940b84954d3eb367dde8ceeb0136ab"
                                  },
                  "universal":  {
-                                   "file":  "app_v6.4.8_universal.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.4.8/app_v6.4.8_universal.apk",
-                                   "size":  46683903,
-                                   "sha256":  "7a5857247b28dcc6cbbf14ce2ca2ef1dea6c8addefab2fcbd2720983bcb3c33d"
+                                   "file":  "app_v6.4.9_universal.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.4.9/app_v6.4.9_universal.apk",
+                                   "size":  46696191,
+                                   "sha256":  "1b796f95b54d2003dfde325a7706b6bd96956aa1f8de5e3876695f02d3da40ac"
                                }
              }
 }
