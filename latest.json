@@ -1,27 +1,27 @@
 {
-    "versionName":  "6.4.3",
-    "versionCode":  249,
-    "tag":  "v6.4.3",
-    "publishedAt":  "2026-12-03T16:32:39+08:00",
-    "changelog":  "- 更新源切换至独立中性镜像仓\n- 常规体验改进与稳定性修复",
+    "versionName":  "6.4.4",
+    "versionCode":  250,
+    "tag":  "v6.4.4",
+    "publishedAt":  "2026-12-04T09:03:01+08:00",
+    "changelog":  "- 修复电视长时间息屏待机与切换 HDMI 信号源后软件卡死问题\n- 息屏/退后台自动释放壁纸与播放器硬件解码器，回到前台无感续播\n- 消除唤醒瞬间主线程网络/系统查询阻塞与长运行内存堆积",
     "apks":  {
                  "arm64-v8a":  {
-                                   "file":  "app_v6.4.3_arm64-v8a.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.4.3/app_v6.4.3_arm64-v8a.apk",
-                                   "size":  31081593,
-                                   "sha256":  "b68e18c36488a92543abffaefc65491c062d61bbf2e219910e328614a74e465f"
+                                   "file":  "app_v6.4.4_arm64-v8a.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.4.4/app_v6.4.4_arm64-v8a.apk",
+                                   "size":  31089785,
+                                   "sha256":  "0411a194953d33cfbc7030b4379f624b63a716f78eb0fa07d994559cb19c6ea9"
                                },
                  "armeabi-v7a":  {
-                                     "file":  "app_v6.4.3_armeabi-v7a.apk",
-                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.4.3/app_v6.4.3_armeabi-v7a.apk",
-                                     "size":  30676105,
-                                     "sha256":  "573ff969213a72b13cb9315c150027e02dfd7c4afcda4ef65b20a18829d94c09"
+                                     "file":  "app_v6.4.4_armeabi-v7a.apk",
+                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.4.4/app_v6.4.4_armeabi-v7a.apk",
+                                     "size":  30684297,
+                                     "sha256":  "32979a2561872dd59183cce156d63a3d7a03f21107f8ed95ac32156f2d6faf4f"
                                  },
                  "universal":  {
-                                   "file":  "app_v6.4.3_universal.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.4.3/app_v6.4.3_universal.apk",
-                                   "size":  47122175,
-                                   "sha256":  "ce99e64ec43e35330d54605a1f54649c010cc3e720ceeeb987980d387b5dcdbf"
+                                   "file":  "app_v6.4.4_universal.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.4.4/app_v6.4.4_universal.apk",
+                                   "size":  47126271,
+                                   "sha256":  "ad7ac637a3b90713bb8bca4e13d627ff392cc390df8de3a7c1f1ffe2dd064f78"
                                }
              }
 }
