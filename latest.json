@@ -1,27 +1,27 @@
 {
-    "versionName":  "6.4.6",
-    "versionCode":  252,
-    "tag":  "v6.4.6",
-    "publishedAt":  "2026-12-04T09:47:31+08:00",
-    "changelog":  "- 修复在线更新因 jsDelivr 缓存延迟误判「已是最新」的问题：清单探测改为实时国内镜像优先，发版秒级可见\n- 修复红果短剧「取流请求未被接受」：同步 2026-12-03 最新 7.4.7.32 协议（清零 x-medusa 设备风险位、升级 field21=369、单集取流主路 + 4 节点回落与编解码协商）\n- 升级在线更新弹窗与设置页：清晰展示「本次更新与修复内容」列表、发布日期及当前版本更新说明\n- 包含 v6.4.4 电视长时间息屏/切换 HDMI 信号源防卡死全量修复",
+    "versionName":  "6.4.7",
+    "versionCode":  253,
+    "tag":  "v6.4.7",
+    "publishedAt":  "2026-12-04T10:06:23+08:00",
+    "changelog":  "- 修复红果短剧点击封面报 openhongguo 未知异常 code 110001：接入原生三层详情与完整分集目录引擎（官网 SSR + V5 preload/v1 + directory/all_items/v/），并将 openhongguo SDK 升级至 0.4.1\n- 修复红果短剧「取流请求未被接受」：同步 2026-12-03 最新 7.4.7.32 协议（清零 x-medusa 设备风险位 + field21=369 + 单集取流主路 + 4 节点与编解码自动协商）\n- 在线更新清单走实时国内镜像，发版后秒级可见最新版并清晰展示更新修复内容",
     "apks":  {
                  "arm64-v8a":  {
-                                   "file":  "app_v6.4.6_arm64-v8a.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.4.6/app_v6.4.6_arm64-v8a.apk",
-                                   "size":  31089785,
-                                   "sha256":  "db89360d81c6a0fa2702b2a2ed98cefac95132b5f0cd45d3b35e9835b39742d2"
+                                   "file":  "app_v6.4.7_arm64-v8a.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.4.7/app_v6.4.7_arm64-v8a.apk",
+                                   "size":  30889081,
+                                   "sha256":  "afdc0add9a66d3657295e1df714a2491ed1af59b35d1a8b96daaf350fd9ac474"
                                },
                  "armeabi-v7a":  {
-                                     "file":  "app_v6.4.6_armeabi-v7a.apk",
-                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.4.6/app_v6.4.6_armeabi-v7a.apk",
-                                     "size":  30684297,
-                                     "sha256":  "c7de39c59c465aaa856257e74bce26bc5ab8cc75d19ae21f7dff7549a5e0ba25"
+                                     "file":  "app_v6.4.7_armeabi-v7a.apk",
+                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.4.7/app_v6.4.7_armeabi-v7a.apk",
+                                     "size":  30438537,
+                                     "sha256":  "1c09990096d62a577d9c08346a4cd1701c05c4621c02d5a3b0770845c9d6a1f3"
                                  },
                  "universal":  {
-                                   "file":  "app_v6.4.6_universal.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.4.6/app_v6.4.6_universal.apk",
-                                   "size":  47130367,
-                                   "sha256":  "7b1457f318f228f8e96cbaf991baa1ee832643ca0e81e89abd609d104c2b4694"
+                                   "file":  "app_v6.4.7_universal.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.4.7/app_v6.4.7_universal.apk",
+                                   "size":  46675711,
+                                   "sha256":  "102a551ef55c9009c0c49b0acd60b2003c175b38c76a01c534d84ba64b84ea60"
                                }
              }
 }
