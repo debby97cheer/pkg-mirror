@@ -1,27 +1,27 @@
 {
-    "versionName":  "6.5.6",
-    "versionCode":  262,
-    "tag":  "v6.5.6",
-    "publishedAt":  "2026-12-05T14:54:08+08:00",
-    "changelog":  "- 修复独立「红果」Tab 内嵌模式下遥控器方向键（如 首页 → 搜索 / 排行榜 / 我的 / 设置 以及播放器控制面板按钮间）无法移动焦点的问题：在红果内嵌容器内直接执行 Android 原生 FocusFinder 寻焦，绕开外层 Compose 对 AndroidView 方向键的拦截，并跳过隐藏的本地库/片源按钮\n- 包含 v6.5.5 顶栏背景全屏无缝沉浸、禁红果自更新弹窗、3 行完整搜索标题、播放器直显弹幕/倍速/清晰度按钮、短剧遥控上下键切集及片尾后台预读下一集无缝连播",
+    "versionName":  "6.5.7",
+    "versionCode":  263,
+    "tag":  "v6.5.7",
+    "publishedAt":  "2026-12-05T15:55:46+08:00",
+    "changelog":  "- 修复遥控器在独立「红果」Tab 内按上键或返回键无法移回 NextTV 顶部导航栏的问题：新增强制顶栏抢焦并同步清除内嵌 AndroidView 残留焦点，在 NextTV 顶栏按 ↓ 精准回落红果\n- 包含 v6.5.6 红果原生焦点导航修复、v6.5.5 顶栏全屏背景无缝沉浸、禁自更新弹窗、3 行完整搜索标题、播放器直显弹幕/倍速/清晰度按钮、短剧遥控上下键切集及片尾预读无缝连播",
     "apks":  {
                  "arm64-v8a":  {
-                                   "file":  "app_v6.5.6_arm64-v8a.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.5.6/app_v6.5.6_arm64-v8a.apk",
+                                   "file":  "app_v6.5.7_arm64-v8a.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.5.7/app_v6.5.7_arm64-v8a.apk",
                                    "size":  32537835,
-                                   "sha256":  "b32c7926aa106f46c523c7c4259f01fb1c23152c989d2abed87588661f9af2b4"
+                                   "sha256":  "427b20a637a726f516622ce2aa6c967208106a7644b22d741fdeb67e5e57a4f2"
                                },
                  "armeabi-v7a":  {
-                                     "file":  "app_v6.5.6_armeabi-v7a.apk",
-                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.5.6/app_v6.5.6_armeabi-v7a.apk",
+                                     "file":  "app_v6.5.7_armeabi-v7a.apk",
+                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.5.7/app_v6.5.7_armeabi-v7a.apk",
                                      "size":  32087291,
-                                     "sha256":  "57571fdba2d055ef7bdac4f81ad228dc7a6b1ccfafd55f51cd88c5afe30d0b11"
+                                     "sha256":  "a4c863a22eb75b855df7f5222dfb7a89be35505c300874e3b2588566151996fc"
                                  },
                  "universal":  {
-                                   "file":  "app_v6.5.6_universal.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.5.6/app_v6.5.6_universal.apk",
+                                   "file":  "app_v6.5.7_universal.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.5.7/app_v6.5.7_universal.apk",
                                    "size":  48324465,
-                                   "sha256":  "2bc5b529af906d85cdf2176d31413ca3511a4b8c71c0a8eac98baeae11d7a944"
+                                   "sha256":  "5368bbeef1b16022a740305490ccc9e14ed6c327722dd1a7b74a6e5b58ff5ee9"
                                }
              }
 }
