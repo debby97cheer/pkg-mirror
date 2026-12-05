@@ -1,27 +1,27 @@
 {
-    "versionName":  "6.5.1",
-    "versionCode":  257,
-    "tag":  "v6.5.1",
-    "publishedAt":  "2026-12-05T12:15:44+08:00",
-    "changelog":  "- 顶栏新增独立「红果」导航 Tab：完整集成 jycao2/hongguoTV 原生源码，保留全部原版界面、独立搜索、独立设置、首页/榜单/自由刷剧、弹幕、账号同步、NAS、三方源、手机遥控与备份恢复功能；原「短剧」Tab 及里面原有的红果完全保留不变\n- 原「短剧」Tab 红果短剧同步新增官方自带时间轴弹幕（V5 签名匿名只读、热评微高亮、刷屏去重、每集自动刷新与下一集无缝预取，播放器支持一键开关与参数调节）\n- 退出独立「红果」Tab 自动安全返回 NextTV，不干扰主应用进程与代理配置",
+    "versionName":  "6.5.2",
+    "versionCode":  258,
+    "tag":  "v6.5.2",
+    "publishedAt":  "2026-12-05T12:59:44+08:00",
+    "changelog":  "- 修复独立「红果」Tab 搜索报错「缺少 OpenCC 词典资源 /opencc/TSPhrases.txt」：补齐 :hongguo-core 内置 OpenCC 简繁词典（5 份）与手机遥控页面 remote.html 资源打包，已校验最终 APK 内完整存在\n- 包含 v6.5.1 顶栏独立「红果」Tab（完整集成 jycao2/hongguoTV 原生界面与全部功能）及原「短剧」Tab 红果官方自带时间轴弹幕",
     "apks":  {
                  "arm64-v8a":  {
-                                   "file":  "app_v6.5.1_arm64-v8a.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.5.1/app_v6.5.1_arm64-v8a.apk",
-                                   "size":  32070497,
-                                   "sha256":  "e1c6c96a2b458549a79734747f674505e5f5dc312aca6b402fec3744387dee83"
+                                   "file":  "app_v6.5.2_arm64-v8a.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.5.2/app_v6.5.2_arm64-v8a.apk",
+                                   "size":  32546027,
+                                   "sha256":  "5bc60c3fce4d0b1327c3a149330b3e95067a531e94994bdda0d400b56b43b993"
                                },
                  "armeabi-v7a":  {
-                                     "file":  "app_v6.5.1_armeabi-v7a.apk",
-                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.5.1/app_v6.5.1_armeabi-v7a.apk",
-                                     "size":  31624049,
-                                     "sha256":  "e1aac3f6f3562edc6be9f17f2783edbf41995090676f819ba7e0795d8ce59efe"
+                                     "file":  "app_v6.5.2_armeabi-v7a.apk",
+                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.5.2/app_v6.5.2_armeabi-v7a.apk",
+                                     "size":  32099579,
+                                     "sha256":  "0e765ba0fb0ceae06f08abe9a09a78bd0f61798132fdd1c7fc9526f2f66d9395"
                                  },
                  "universal":  {
-                                   "file":  "app_v6.5.1_universal.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.5.1/app_v6.5.1_universal.apk",
-                                   "size":  47857127,
-                                   "sha256":  "0daf97fd2d324b93893fe945e6fe3ee3274367b1da2745bf525fab9cf77baa27"
+                                   "file":  "app_v6.5.2_universal.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.5.2/app_v6.5.2_universal.apk",
+                                   "size":  48332657,
+                                   "sha256":  "5f285c22bf557f20f20016b44010fb54294e49df376946a03085992013e3e5e2"
                                }
              }
 }
