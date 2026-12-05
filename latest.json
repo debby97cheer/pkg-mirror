@@ -1,27 +1,27 @@
 {
-    "versionName":  "6.5.7",
-    "versionCode":  263,
-    "tag":  "v6.5.7",
-    "publishedAt":  "2026-12-05T15:55:46+08:00",
-    "changelog":  "- 修复遥控器在独立「红果」Tab 内按上键或返回键无法移回 NextTV 顶部导航栏的问题：新增强制顶栏抢焦并同步清除内嵌 AndroidView 残留焦点，在 NextTV 顶栏按 ↓ 精准回落红果\n- 包含 v6.5.6 红果原生焦点导航修复、v6.5.5 顶栏全屏背景无缝沉浸、禁自更新弹窗、3 行完整搜索标题、播放器直显弹幕/倍速/清晰度按钮、短剧遥控上下键切集及片尾预读无缝连播",
+    "versionName":  "6.5.8",
+    "versionCode":  264,
+    "tag":  "v6.5.8",
+    "publishedAt":  "2026-12-05T20:36:51+08:00",
+    "changelog":  "- 修复「设置 → 顶部导航 → 导航栏位置」方向微调箭头（←/→/↑/↓/复位）遥控器焦点无法移过去的问题（修复设置右侧正文区 onKeyEvent 抢先拦截 DirectionLeft 导致所有横向多按钮行按左键直接跳回左侧菜单栏的根因，并为导航栏微调行建立显式上下左右焦点链）\n- 包含 v6.5.7 独立「红果」Tab 顶栏双向焦点互通、v6.5.6 红果原生寻焦及 v6.5.5 沉浸顶栏/直显弹幕倍速/上下键切集/无缝连播",
     "apks":  {
                  "arm64-v8a":  {
-                                   "file":  "app_v6.5.7_arm64-v8a.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.5.7/app_v6.5.7_arm64-v8a.apk",
+                                   "file":  "app_v6.5.8_arm64-v8a.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.5.8/app_v6.5.8_arm64-v8a.apk",
                                    "size":  32537835,
-                                   "sha256":  "427b20a637a726f516622ce2aa6c967208106a7644b22d741fdeb67e5e57a4f2"
+                                   "sha256":  "5fcb2f38a0f7c5a629519897540964d4a308405e4bc76ec0384a674627667e37"
                                },
                  "armeabi-v7a":  {
-                                     "file":  "app_v6.5.7_armeabi-v7a.apk",
-                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.5.7/app_v6.5.7_armeabi-v7a.apk",
-                                     "size":  32087291,
-                                     "sha256":  "a4c863a22eb75b855df7f5222dfb7a89be35505c300874e3b2588566151996fc"
+                                     "file":  "app_v6.5.8_armeabi-v7a.apk",
+                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.5.8/app_v6.5.8_armeabi-v7a.apk",
+                                     "size":  32091387,
+                                     "sha256":  "80d6b700392ed8ed41521a09dd817e83fd1f3525f89560ebf4b9a2184cb612ae"
                                  },
                  "universal":  {
-                                   "file":  "app_v6.5.7_universal.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.5.7/app_v6.5.7_universal.apk",
+                                   "file":  "app_v6.5.8_universal.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.5.8/app_v6.5.8_universal.apk",
                                    "size":  48324465,
-                                   "sha256":  "5368bbeef1b16022a740305490ccc9e14ed6c327722dd1a7b74a6e5b58ff5ee9"
+                                   "sha256":  "e5baf143029abbee72c6f74a001d9e14bdf102f3080f90cfbcf505f747da53fd"
                                }
              }
 }
