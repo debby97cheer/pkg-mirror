@@ -1,27 +1,27 @@
 {
-    "versionName":  "6.6.2",
-    "versionCode":  268,
-    "tag":  "v6.6.2",
-    "publishedAt":  "2026-12-07T13:59:39+08:00",
-    "changelog":  "- 修复 WeBox 脚本（如小柚子、小黄人、粉猪追剧、蒙太奇等 WeBox.define(meta({...})) + 顶部 CONFIG + 大 Base64 图标写法）误报「define 里没有 id 字段」，以及常量引用版本号（如 红果短剧 version: SOURCE_VERSION）显示 v? 的问题\n- 「设置 → 片源接入 → 脚本源（WeBox）」测试按钮升级为「测试全部」：逐个实测所有可用 WeBox 脚本，实时在每行显示测通/失败状态与耗时并汇总全部结果\n- 包含 v6.6.1 .webox.enc 内置 AES-256-GCM 解密、预读缓存秒出快进预览帧、平板/手机全套触屏手势及资源库严格番号过滤",
+    "versionName":  "6.6.4",
+    "versionCode":  270,
+    "tag":  "v6.6.4",
+    "publishedAt":  "2026-12-07T18:42:02+08:00",
+    "changelog":  "- 直播测速全面升级：支持「暂停测速 / 继续测速」断点续测、开启「空闲测速」后台温和自动测速（看电影/直播时自动避让暂停不抢带宽）、结果持久化落盘（重启不丢），默认测速自动跳过此前已测通的可播频道，需要复测时可点「重测全部」\n- 修复小米电视下移导航栏后影视页 Hero 及非沉浸页顶栏重叠，修复商店页最右侧「更新目录」按钮被挤扁裁切\n- 优化资源库布局与离线缓存：左女优栏收窄至 142dp、右侧扩展为 5 列大海报墙，新增内存+磁盘离线持久化缓存 0ms 秒开\n- 修复抖音播放页遥控器无法聚焦右侧固定操作栏：按 → 直接进入右侧按钮栏（↑↓ 选按钮、确认键执行、← 或返回键回视频）",
     "apks":  {
                  "arm64-v8a":  {
-                                   "file":  "app_v6.6.2_arm64-v8a.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.6.2/app_v6.6.2_arm64-v8a.apk",
-                                   "size":  32574780,
-                                   "sha256":  "13b66073c6c7397f6ab03fe2569d33c3c92b596c2c7250bbec1f5f1ec6808306"
+                                   "file":  "app_v6.6.4_arm64-v8a.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.6.4/app_v6.6.4_arm64-v8a.apk",
+                                   "size":  32587068,
+                                   "sha256":  "0e6b641f095a668a4846a9efbc2178520b01a798a22cf9ff125f63bb9890a27d"
                                },
                  "armeabi-v7a":  {
-                                     "file":  "app_v6.6.2_armeabi-v7a.apk",
-                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.6.2/app_v6.6.2_armeabi-v7a.apk",
-                                     "size":  32124236,
-                                     "sha256":  "ee5d4a1282c5f25a5ea6295a33ec717fb0f1cdd8eb12cff1cc6a382eccc068a5"
+                                     "file":  "app_v6.6.4_armeabi-v7a.apk",
+                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.6.4/app_v6.6.4_armeabi-v7a.apk",
+                                     "size":  32136524,
+                                     "sha256":  "53f0772d2c6a4e7f40251804a09ec87bf20e1bec6766d8c9b322a407361d1cf5"
                                  },
                  "universal":  {
-                                   "file":  "app_v6.6.2_universal.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.6.2/app_v6.6.2_universal.apk",
-                                   "size":  48361410,
-                                   "sha256":  "a74f7b45bacfd23becfd84ccd4cc832214c922abcbe319e060e18d8b23a6c6d6"
+                                   "file":  "app_v6.6.4_universal.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.6.4/app_v6.6.4_universal.apk",
+                                   "size":  48373698,
+                                   "sha256":  "e83faa638277923f5369540d7f385357414bd5fbef0f022096179b8a26aeb11a"
                                }
              }
 }
