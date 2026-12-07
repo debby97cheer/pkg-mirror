@@ -1,27 +1,27 @@
 {
-    "versionName":  "6.5.8",
-    "versionCode":  264,
-    "tag":  "v6.5.8",
-    "publishedAt":  "2026-12-05T20:36:51+08:00",
-    "changelog":  "- 修复「设置 → 顶部导航 → 导航栏位置」方向微调箭头（←/→/↑/↓/复位）遥控器焦点无法移过去的问题（修复设置右侧正文区 onKeyEvent 抢先拦截 DirectionLeft 导致所有横向多按钮行按左键直接跳回左侧菜单栏的根因，并为导航栏微调行建立显式上下左右焦点链）\n- 包含 v6.5.7 独立「红果」Tab 顶栏双向焦点互通、v6.5.6 红果原生寻焦及 v6.5.5 沉浸顶栏/直显弹幕倍速/上下键切集/无缝连播",
+    "versionName":  "6.5.9",
+    "versionCode":  265,
+    "tag":  "v6.5.9",
+    "publishedAt":  "2026-12-07T09:04:22+08:00",
+    "changelog":  "- 全面重构电影/视频播放与缓冲引擎：新增点播 HLS（.m3u8）2–4 路多线程滑动窗口并发预读（打破单连接限速、复用在途下载、快进立刻取消旧请求、遇 429/403 自动熔断）\n- 优化缓冲与网络层：DefaultLoadControl 开启时间优先与 15 秒回退缓冲（倒退秒开不重下）、升级 OkHttp 16 连接池与 10s/12s 快速失败重试策略、扩展国内采集站 CDN 智能直连识别、LocalProxy 升级为 Range 流式透传、取消直链起播时预览抽帧抢连接\n- 优化观影反馈：进度条新增已缓冲轨道，真实统计播放器下载网速（含并发预读），缓冲超过 1 秒显示网速与已缓冲秒数，卡顿超 8 秒自动提示按 ↑/菜单键切更快线路",
     "apks":  {
                  "arm64-v8a":  {
-                                   "file":  "app_v6.5.8_arm64-v8a.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.5.8/app_v6.5.8_arm64-v8a.apk",
-                                   "size":  32537835,
-                                   "sha256":  "5fcb2f38a0f7c5a629519897540964d4a308405e4bc76ec0384a674627667e37"
+                                   "file":  "app_v6.5.9_arm64-v8a.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.5.9/app_v6.5.9_arm64-v8a.apk",
+                                   "size":  32546027,
+                                   "sha256":  "d45fe875bb9eb1751fc9a4967c4eb6b1dab618125efa152bb6a2c8df2ddfa8c4"
                                },
                  "armeabi-v7a":  {
-                                     "file":  "app_v6.5.8_armeabi-v7a.apk",
-                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.5.8/app_v6.5.8_armeabi-v7a.apk",
-                                     "size":  32091387,
-                                     "sha256":  "80d6b700392ed8ed41521a09dd817e83fd1f3525f89560ebf4b9a2184cb612ae"
+                                     "file":  "app_v6.5.9_armeabi-v7a.apk",
+                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.5.9/app_v6.5.9_armeabi-v7a.apk",
+                                     "size":  32099579,
+                                     "sha256":  "30705520f15fa61cdf6b51d1acdd780c703e52e82494a75af4c26bab2d564ad5"
                                  },
                  "universal":  {
-                                   "file":  "app_v6.5.8_universal.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.5.8/app_v6.5.8_universal.apk",
-                                   "size":  48324465,
-                                   "sha256":  "e5baf143029abbee72c6f74a001d9e14bdf102f3080f90cfbcf505f747da53fd"
+                                   "file":  "app_v6.5.9_universal.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.5.9/app_v6.5.9_universal.apk",
+                                   "size":  48332657,
+                                   "sha256":  "b8b98c918123b6c9c617c8e2749fdf7e3532e07ee0be3bd0b13f4b155e6363bc"
                                }
              }
 }
