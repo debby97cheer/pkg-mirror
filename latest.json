@@ -1,27 +1,27 @@
 {
-    "versionName":  "6.6.5",
-    "versionCode":  271,
-    "tag":  "v6.6.5",
-    "publishedAt":  "2026-12-08T10:45:58+08:00",
-    "changelog":  "- 桌面守护四层全面对齐 Aerial 2.25（彻底解决小米电视 com.mitv.tvhome 拦不住与待机被杀掉线）：\n  1) home_guard.xml 补齐 typeWindowStateChanged + flagDefault + canRequestFilterKeyEvents=true（capabilities=8）+ 0ms 零延迟；\n  2) 清单新增 COMMON_HOME / HOME.CC 国产电视桌面类别、PACKAGE_USAGE_STATS 权限与后台防杀复活三件套（RevivalListener + RevivalSyncService + RevivalAccountService）；\n  3) HomeGuardService 新增 onKeyEvent(KEYCODE_HOME) 拦截、ACTION_CLOSE_SYSTEM_DIALOGS(reason=homekey) 广播监听、com.mitv.tvhome 等全厂商名单及老小米/海信 UsageStatsManager 兜底轮询；\n  4) 「设置 → 桌面守护」新增按键过滤/用量统计/防杀复活状态展示与一键开启入口",
+    "versionName":  "6.6.6",
+    "versionCode":  272,
+    "tag":  "v6.6.6",
+    "publishedAt":  "2026-12-08T11:17:51+08:00",
+    "changelog":  "- 同步 Aerial 2.26 桌面守护修复（#1946 / #1924）：\n  1) Android 6 小米电视任务中心「清空全部」销毁主桌面任务但不杀进程时，800ms 后若无真实第三方应用切入前台则自动拉回 NextTV，不再滞留小米原厂桌面；\n  2) 同步适配坚果投影 Android 13+ 使用 Home Intent 拉起主桌面；\n- 竖屏手机 UI 与顶部导航栏全面适配（横屏/电视布局不变）：\n  1) 取消竖屏右侧 132dp 电视状态胶囊留白，顶部导航改为全宽可横滑 LazyRow（自动滚动当前 Tab 到视野内）与 58dp 紧凑栏高；\n  2) 影视 Hero、详情页、片源/选集抽屉、直播页、资源库（含详情弹窗）在竖屏切换为顶部横滑分组 + 2~3 列网格；\n  3) 搜索、分类、站点浏览、我的书架、B站收藏、阅读目录及所有设置/登录/免责声明/播放器浮层弹窗改为响应式最大宽度",
     "apks":  {
                  "arm64-v8a":  {
-                                   "file":  "app_v6.6.5_arm64-v8a.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.6.5/app_v6.6.5_arm64-v8a.apk",
-                                   "size":  32561651,
-                                   "sha256":  "9f7b66bd363bb84b22495be86a93564a5108f85d48d1edf8cfa875356c73e184"
+                                   "file":  "app_v6.6.6_arm64-v8a.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.6.6/app_v6.6.6_arm64-v8a.apk",
+                                   "size":  32569843,
+                                   "sha256":  "4c4b831b3ede344b8fa6bacf4c075b12064efafd8525464c3965974b81127608"
                                },
                  "armeabi-v7a":  {
-                                     "file":  "app_v6.6.5_armeabi-v7a.apk",
-                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.6.5/app_v6.6.5_armeabi-v7a.apk",
-                                     "size":  32111107,
-                                     "sha256":  "c420d6c50eb523ca1e6a4e181a6b388db3ec1040d874ec0ddc91b0b76e6d0f8e"
+                                     "file":  "app_v6.6.6_armeabi-v7a.apk",
+                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.6.6/app_v6.6.6_armeabi-v7a.apk",
+                                     "size":  32119299,
+                                     "sha256":  "b2d2265435da4124a11fff5ad59c5cc877b2d9f2c8343f4db92af81bb5e8d107"
                                  },
                  "universal":  {
-                                   "file":  "app_v6.6.5_universal.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.6.5/app_v6.6.5_universal.apk",
-                                   "size":  48348281,
-                                   "sha256":  "424d60ab66b9f3aea4dd6e60335575d6df5f6e0d177df7e0da865269972f3e3a"
+                                   "file":  "app_v6.6.6_universal.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.6.6/app_v6.6.6_universal.apk",
+                                   "size":  48356473,
+                                   "sha256":  "134d23fe64048371a6757b8b6bfb568544942736365c2593144b5060ea88166c"
                                }
              }
 }
