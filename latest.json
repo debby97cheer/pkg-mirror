@@ -1,27 +1,27 @@
 {
-    "versionName":  "6.6.9",
-    "versionCode":  275,
-    "tag":  "v6.6.9",
-    "publishedAt":  "2026-12-08T16:36:19+08:00",
-    "changelog":  "- 直播播放器操控全面升级（电视遥控器 + 手机触屏双适配）：\n  1) 遥控器 ↑ / ↓ 键及 CH+ / CH- 频道加减键一步直接上下换台（控制条隐藏/缓冲/线路异常时均可直接换台，顶部轻提示不弹底栏遮挡画面）；\n  2) 遥控器 OK 键一键唤出底部控制条并直接聚焦按钮行（方向键选频道列表/切换线路/暂停/画面比例/音轨/返回，↑/↓ 退回换台模式）；\n  3) 遥控器菜单键或 ← 键直接打开全新左侧「频道列表」抽屉选台，→ 键打开「切换线路」；\n  4) 手机/平板触屏新增画面中间区上下滑动换台（上滑下一台、下滑上一台并实时展示目标台名预览，左右 18% 边缘保留亮度/音量调节）",
+    "versionName":  "6.7.0",
+    "versionCode":  276,
+    "tag":  "v6.7.0",
+    "publishedAt":  "2026-12-08T17:00:39+08:00",
+    "changelog":  "- 直播频道列表收窄透明化，不再遮挡正在播放的节目：\n  1) 宽度按频道名称字数自适应收窄至 156~216dp，移除全屏暗色遮罩，改为轻半透明左侧条 + 文字投影，点击右侧空白处即关闭；\n- 直播换台近乎无缝秒开（告别黑屏等待）：\n  1) 开启 PlayerView 保帧（keep_content_on_player_reset）且换台不弹全屏黑底等待页，画面无缝承接上一台最后一帧直到新台首帧出图；\n  2) 直播起播缓冲由 1500ms 降至 350ms，新增 LiveChannelPrewarmer 后台预热相邻上下台（+1/-1）的 DNS/TCP/TLS 连接、302 跳转、HLS 清单及起播首片，换台 0ms 命中；\n- 修复 mursor.ottiptv.cc 等国内 IPTV 域名在代理 Fake-IP 下播放失败：\n  1) 将 ottiptv. / zbds.top / fanmingming. / miguvideo. / cmvideo. / iyouhun. 加入国内直连分流白名单，PlaybackDirectDns / DualPathDns 对非境外域名优先走国内 doh.pub 解析真实 IP",
     "apks":  {
                  "arm64-v8a":  {
-                                   "file":  "app_v6.6.9_arm64-v8a.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.6.9/app_v6.6.9_arm64-v8a.apk",
+                                   "file":  "app_v6.7.0_arm64-v8a.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.7.0/app_v6.7.0_arm64-v8a.apk",
                                    "size":  32586227,
-                                   "sha256":  "f42628851453758808bddb0de3dd06c802bf19e27ad67094752b048a4a0cea40"
+                                   "sha256":  "8a90022281751944176200e87934f780d22a9fca497453265b78f3362843739f"
                                },
                  "armeabi-v7a":  {
-                                     "file":  "app_v6.6.9_armeabi-v7a.apk",
-                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.6.9/app_v6.6.9_armeabi-v7a.apk",
-                                     "size":  32135683,
-                                     "sha256":  "52a19b8232a2ac0b54d6612bcf4884383b828e355a6e9ae42a4c872b8de7dc38"
+                                     "file":  "app_v6.7.0_armeabi-v7a.apk",
+                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.7.0/app_v6.7.0_armeabi-v7a.apk",
+                                     "size":  32139779,
+                                     "sha256":  "e62ccff6aed41d2ff1d7762c0f6ddc6de0ad1945693d1baecc07c0544a457a61"
                                  },
                  "universal":  {
-                                   "file":  "app_v6.6.9_universal.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.6.9/app_v6.6.9_universal.apk",
+                                   "file":  "app_v6.7.0_universal.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.7.0/app_v6.7.0_universal.apk",
                                    "size":  48372857,
-                                   "sha256":  "6ce623bb0d54a95281440e7a460dfbdf3ffecf902720a35f22e05fc2c67c19c0"
+                                   "sha256":  "55e601cc70a165edc450573df5b0de5724a9508d84ac732446784751476fe104"
                                }
              }
 }
