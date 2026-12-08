@@ -1,27 +1,27 @@
 {
-    "versionName":  "6.6.7",
-    "versionCode":  273,
-    "tag":  "v6.6.7",
-    "publishedAt":  "2026-12-08T15:43:07+08:00",
-    "changelog":  "- 直播源 M3U / M3U8 全面支持自定义 User-Agent：\n  1) 「设置 → 直播源」与「设置 → 片源接入 → 直播源」新增自定义直播 User-Agent 配置、常用 IPTV UA 一键预设（okhttp/3.15 / okHttp/Mod-1.0.1 / AptvPlayer / VLC / PotPlayer / Chrome）及多条独立 M3U/M3U8 源管理；\n  2) 支持单条 .m3u8 直播流自动封装，拉取订阅、选线探测、并发测速、播放器起播/换台与时移回看全链路自动携带所配 User-Agent；\n  3) 兼容 TVBox lives[].ua / userAgent、M3U #EXTVLCOPT:http-user-agent= / #KODIPROP:stream_headers / #EXTINF user-agent= 以及 URL|User-Agent=... 写法",
+    "versionName":  "6.6.8",
+    "versionCode":  274,
+    "tag":  "v6.6.8",
+    "publishedAt":  "2026-12-08T16:01:41+08:00",
+    "changelog":  "- 解决关闭全部内置直播源后仍出现数千频道的问题：\n  1) 新增「加载影视订阅自带直播源（lives[]）」独立开关（直播页顶部可一键点「订阅lives：关」，设置 → 直播源 / 片源接入同步提供），关闭后不再混入影视订阅附带的数千频道；\n  2) 直播页副标题直显来源构成（自定义 / 内置 / 订阅lives / WeBox），并加固内置直播源空集持久化；\n- 自己添加的自定义直播源支持独立分组与线路隔离：\n  1) 直播页左侧（竖屏顶部）分组栏绿色高亮置顶「我的自定义」，添加多条自定义源时自动按单源展开「自定义 · 源名」，可单独选中播放和单独测速；\n  2) 自定义频道与公开/订阅源彻底隔离，不再混拼线路或撞测速缓存，严格使用自定义线路与 User-Agent",
     "apks":  {
                  "arm64-v8a":  {
-                                   "file":  "app_v6.6.7_arm64-v8a.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.6.7/app_v6.6.7_arm64-v8a.apk",
+                                   "file":  "app_v6.6.8_arm64-v8a.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.6.8/app_v6.6.8_arm64-v8a.apk",
                                    "size":  32578035,
-                                   "sha256":  "7b0d1760f9f6dc1e3996eee6a0308efb0edc51c2a91593023d832a91c37c0ceb"
+                                   "sha256":  "2ac3dee098db78d13c8ef7b7890723dc9d0220be34f8700a90ca8e501655b8ce"
                                },
                  "armeabi-v7a":  {
-                                     "file":  "app_v6.6.7_armeabi-v7a.apk",
-                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.6.7/app_v6.6.7_armeabi-v7a.apk",
-                                     "size":  32127491,
-                                     "sha256":  "ce7cb6db8bc5b698468d4dd254a06dd4a8a174751e143f37bb8df31c5e877057"
+                                     "file":  "app_v6.6.8_armeabi-v7a.apk",
+                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.6.8/app_v6.6.8_armeabi-v7a.apk",
+                                     "size":  32131587,
+                                     "sha256":  "c726f6b36d3a3d663a3b63ce09b92bd9a948b1bdae6566500740947388f9b9f2"
                                  },
                  "universal":  {
-                                   "file":  "app_v6.6.7_universal.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.6.7/app_v6.6.7_universal.apk",
+                                   "file":  "app_v6.6.8_universal.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.6.8/app_v6.6.8_universal.apk",
                                    "size":  48364665,
-                                   "sha256":  "d7656f61772d436ef5e58f19426736b05cea27586ae5c838da3fc6e535f28b5d"
+                                   "sha256":  "8d4897fae8981d92c3503bd156ce9320b2564cc8ebcd2d8af7d9f5da2a9e1e34"
                                }
              }
 }
