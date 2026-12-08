@@ -1,27 +1,27 @@
 {
-    "versionName":  "6.6.8",
-    "versionCode":  274,
-    "tag":  "v6.6.8",
-    "publishedAt":  "2026-12-08T16:01:41+08:00",
-    "changelog":  "- 解决关闭全部内置直播源后仍出现数千频道的问题：\n  1) 新增「加载影视订阅自带直播源（lives[]）」独立开关（直播页顶部可一键点「订阅lives：关」，设置 → 直播源 / 片源接入同步提供），关闭后不再混入影视订阅附带的数千频道；\n  2) 直播页副标题直显来源构成（自定义 / 内置 / 订阅lives / WeBox），并加固内置直播源空集持久化；\n- 自己添加的自定义直播源支持独立分组与线路隔离：\n  1) 直播页左侧（竖屏顶部）分组栏绿色高亮置顶「我的自定义」，添加多条自定义源时自动按单源展开「自定义 · 源名」，可单独选中播放和单独测速；\n  2) 自定义频道与公开/订阅源彻底隔离，不再混拼线路或撞测速缓存，严格使用自定义线路与 User-Agent",
+    "versionName":  "6.6.9",
+    "versionCode":  275,
+    "tag":  "v6.6.9",
+    "publishedAt":  "2026-12-08T16:36:19+08:00",
+    "changelog":  "- 直播播放器操控全面升级（电视遥控器 + 手机触屏双适配）：\n  1) 遥控器 ↑ / ↓ 键及 CH+ / CH- 频道加减键一步直接上下换台（控制条隐藏/缓冲/线路异常时均可直接换台，顶部轻提示不弹底栏遮挡画面）；\n  2) 遥控器 OK 键一键唤出底部控制条并直接聚焦按钮行（方向键选频道列表/切换线路/暂停/画面比例/音轨/返回，↑/↓ 退回换台模式）；\n  3) 遥控器菜单键或 ← 键直接打开全新左侧「频道列表」抽屉选台，→ 键打开「切换线路」；\n  4) 手机/平板触屏新增画面中间区上下滑动换台（上滑下一台、下滑上一台并实时展示目标台名预览，左右 18% 边缘保留亮度/音量调节）",
     "apks":  {
                  "arm64-v8a":  {
-                                   "file":  "app_v6.6.8_arm64-v8a.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.6.8/app_v6.6.8_arm64-v8a.apk",
-                                   "size":  32578035,
-                                   "sha256":  "2ac3dee098db78d13c8ef7b7890723dc9d0220be34f8700a90ca8e501655b8ce"
+                                   "file":  "app_v6.6.9_arm64-v8a.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.6.9/app_v6.6.9_arm64-v8a.apk",
+                                   "size":  32586227,
+                                   "sha256":  "f42628851453758808bddb0de3dd06c802bf19e27ad67094752b048a4a0cea40"
                                },
                  "armeabi-v7a":  {
-                                     "file":  "app_v6.6.8_armeabi-v7a.apk",
-                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.6.8/app_v6.6.8_armeabi-v7a.apk",
-                                     "size":  32131587,
-                                     "sha256":  "c726f6b36d3a3d663a3b63ce09b92bd9a948b1bdae6566500740947388f9b9f2"
+                                     "file":  "app_v6.6.9_armeabi-v7a.apk",
+                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.6.9/app_v6.6.9_armeabi-v7a.apk",
+                                     "size":  32135683,
+                                     "sha256":  "52a19b8232a2ac0b54d6612bcf4884383b828e355a6e9ae42a4c872b8de7dc38"
                                  },
                  "universal":  {
-                                   "file":  "app_v6.6.8_universal.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.6.8/app_v6.6.8_universal.apk",
-                                   "size":  48364665,
-                                   "sha256":  "8d4897fae8981d92c3503bd156ce9320b2564cc8ebcd2d8af7d9f5da2a9e1e34"
+                                   "file":  "app_v6.6.9_universal.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.6.9/app_v6.6.9_universal.apk",
+                                   "size":  48372857,
+                                   "sha256":  "6ce623bb0d54a95281440e7a460dfbdf3ffecf902720a35f22e05fc2c67c19c0"
                                }
              }
 }
