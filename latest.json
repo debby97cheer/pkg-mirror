@@ -1,27 +1,27 @@
 {
-    "versionName":  "6.7.1",
-    "versionCode":  277,
-    "tag":  "v6.7.1",
-    "publishedAt":  "2026-12-08T19:11:36+08:00",
-    "changelog":  "- 根治红米 G Pro 27U / HyperOS 等 3GB 4K 电视开机早启 WebView 闪退（SIGTRAP）与内存吃紧问题：\n  1) 新增 WebViewGuard 启动前体检哨兵：开机 Direct Boot 未完全解锁或系统 WebView 缺失 SandboxedProcessService0 子进程服务时优雅拦截，彻底避免 Chromium 抛出 Illegal meta data value 并触发 libwebviewchromium.so SIGTRAP 强杀桌面；\n  2) 冷启动零 WebView（Zangetsu JS 源改为按需懒加载），系统内存重压时同步销毁 JsRuntime / ZangetsuRuntime / QuickJsBridge 全部闲置隐藏 WebView 归还 100MB+ 原生内存；\n  3) 将低内存策略物理内存阈值由 2.2GB 放宽至 3.3GB，让 3GB 级 4K 电视/显示器（可用约 2.8GB）自动启用紧凑图片与播放缓冲预算，大幅缓解卡顿",
+    "versionName":  "6.7.2",
+    "versionCode":  278,
+    "tag":  "v6.7.2",
+    "publishedAt":  "2026-12-09T08:55:37+08:00",
+    "changelog":  "- 修复「应用」桌面长按应用设置「电视开机时打开（开机自启动）」不生效的问题：\n  1) AerialHomeHost 正式接入上游 AerialSettings.bootApp / bootSource 与 BootOpen 状态机，支持冷开机、待机被杀冷唤醒及亮屏唤醒自动拉起指定应用或 HDMI 信号源（开机断网最多等待 8 秒，按 Home 回到桌面不会循环重开）；\n  2) BootReceiver 与 MainActivity 同步接入开机唤醒与 Home 键记录，并已在 N1 实机通过冷启拉起验证；\n- 修复「红果」Tab 详情页短剧集数显示不全 / 翻页跳集的问题：\n  1) 将详情页选集网格由被顶栏裁切的 4行×8列=32集 改为首屏 100% 完整展示的 2行×10列=20集（与播放器选集每组 20 集一致），翻页栏明确显示「第 1–20 集 / 共 N 集」；\n  2) 增强 series_episode_info.episode_total_cnt 提取与全量分集接口失败自动重试一次，避免偶发降级只显示 3~5 集",
     "apks":  {
                  "arm64-v8a":  {
-                                   "file":  "app_v6.7.1_arm64-v8a.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.7.1/app_v6.7.1_arm64-v8a.apk",
-                                   "size":  32590323,
-                                   "sha256":  "6ef29b5cb25d0c7c3d48ef1b1c178c4e626bbebceef13ae157bb8a3f607a735d"
+                                   "file":  "app_v6.7.2_arm64-v8a.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.7.2/app_v6.7.2_arm64-v8a.apk",
+                                   "size":  32598515,
+                                   "sha256":  "15883a52d10da0a6c6ca58d600aa64e597b59ce2e204f15481fa2ee5d648e396"
                                },
                  "armeabi-v7a":  {
-                                     "file":  "app_v6.7.1_armeabi-v7a.apk",
-                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.7.1/app_v6.7.1_armeabi-v7a.apk",
-                                     "size":  32143875,
-                                     "sha256":  "4ddba7eb0d30af974eaa77c221de8be780bec768d47f8e66c39d367aa53fff6d"
+                                     "file":  "app_v6.7.2_armeabi-v7a.apk",
+                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.7.2/app_v6.7.2_armeabi-v7a.apk",
+                                     "size":  32147971,
+                                     "sha256":  "1ace8641b47165e4f86fd494cf1a565126a9718676cc764d74dcdbbb88ecacd1"
                                  },
                  "universal":  {
-                                   "file":  "app_v6.7.1_universal.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.7.1/app_v6.7.1_universal.apk",
-                                   "size":  48376953,
-                                   "sha256":  "73f9d34b7449c5ff5e945f2829e41257a4c80af00a7ef763f4dade614562112a"
+                                   "file":  "app_v6.7.2_universal.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.7.2/app_v6.7.2_universal.apk",
+                                   "size":  48385145,
+                                   "sha256":  "8bf33c2a13ccea11b3080006bf3f47a28d401d57f73fff80f53268014afa5a5d"
                                }
              }
 }
