@@ -1,27 +1,27 @@
 {
-    "versionName":  "6.7.2",
-    "versionCode":  278,
-    "tag":  "v6.7.2",
-    "publishedAt":  "2026-12-09T08:55:37+08:00",
-    "changelog":  "- 修复「应用」桌面长按应用设置「电视开机时打开（开机自启动）」不生效的问题：\n  1) AerialHomeHost 正式接入上游 AerialSettings.bootApp / bootSource 与 BootOpen 状态机，支持冷开机、待机被杀冷唤醒及亮屏唤醒自动拉起指定应用或 HDMI 信号源（开机断网最多等待 8 秒，按 Home 回到桌面不会循环重开）；\n  2) BootReceiver 与 MainActivity 同步接入开机唤醒与 Home 键记录，并已在 N1 实机通过冷启拉起验证；\n- 修复「红果」Tab 详情页短剧集数显示不全 / 翻页跳集的问题：\n  1) 将详情页选集网格由被顶栏裁切的 4行×8列=32集 改为首屏 100% 完整展示的 2行×10列=20集（与播放器选集每组 20 集一致），翻页栏明确显示「第 1–20 集 / 共 N 集」；\n  2) 增强 series_episode_info.episode_total_cnt 提取与全量分集接口失败自动重试一次，避免偶发降级只显示 3~5 集",
+    "versionName":  "6.7.3",
+    "versionCode":  279,
+    "tag":  "v6.7.3",
+    "publishedAt":  "2026-12-10T15:36:21+08:00",
+    "changelog":  "- 新增应用页「桌面音乐模块」（默认停靠在时间模块旁，可自由移动、隐藏与显示）：\n  1) 实时展示专辑封面、歌名、歌手、同步滚动歌词与播放进度，支持上一曲 / 播放暂停 / 下一曲操作；\n  2) 无缝衔接「音乐」Tab：无队列时点播放自动续播最近/收藏/本地歌曲，点击封面/歌词直达「音乐」页（播歌中直进全屏播放页）；\n  3) 支持遥控器原地拖动（点右上角「移」方向键实时挪动、确认保存、返回撤销）、触屏直接按住拖拽、右上角「×」一键隐藏，以及「设置 → 顶部导航 → 桌面音乐模块」开关显隐与微调（屏保与控制中心弹出时自动避让）；\n- 同步全部上游参考项目最新更新：\n  1) Open Shelf 商店目录同步至 v0.14.0；\n  2) 红果短剧同步至 0.37.4（片尾 20 秒提前预热下一集减少换集卡顿、自由刷剧进详情补齐系列剧与相关推荐、系列剧连播按季号递增防跳回上一季、本地收藏/历史进度行叠底防截断、顶栏隐藏模块焦点链补齐）；\n  3) Aerial 桌面与守护同步至 v2.27（旧版 Android 6 软解关键帧兜底、壁纸解码位图及时回收与 12MB 轻量缓冲、固件升级向导高优先级 Home 放行、小米儿童桌面/信号源壳临时放行守护避免 0.2s 误拉回）",
     "apks":  {
                  "arm64-v8a":  {
-                                   "file":  "app_v6.7.2_arm64-v8a.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.7.2/app_v6.7.2_arm64-v8a.apk",
-                                   "size":  32598515,
-                                   "sha256":  "15883a52d10da0a6c6ca58d600aa64e597b59ce2e204f15481fa2ee5d648e396"
+                                   "file":  "app_v6.7.3_arm64-v8a.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.7.3/app_v6.7.3_arm64-v8a.apk",
+                                   "size":  32610803,
+                                   "sha256":  "558fcdc322f66055f216f9ccf77ca88a673fd611db2871b2206c084a1976c7aa"
                                },
                  "armeabi-v7a":  {
-                                     "file":  "app_v6.7.2_armeabi-v7a.apk",
-                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.7.2/app_v6.7.2_armeabi-v7a.apk",
-                                     "size":  32147971,
-                                     "sha256":  "1ace8641b47165e4f86fd494cf1a565126a9718676cc764d74dcdbbb88ecacd1"
+                                     "file":  "app_v6.7.3_armeabi-v7a.apk",
+                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.7.3/app_v6.7.3_armeabi-v7a.apk",
+                                     "size":  32160259,
+                                     "sha256":  "06b64300462a1876dae86e862b303841f63557a05d46c46d7a44d4072203c761"
                                  },
                  "universal":  {
-                                   "file":  "app_v6.7.2_universal.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.7.2/app_v6.7.2_universal.apk",
-                                   "size":  48385145,
-                                   "sha256":  "8bf33c2a13ccea11b3080006bf3f47a28d401d57f73fff80f53268014afa5a5d"
+                                   "file":  "app_v6.7.3_universal.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.7.3/app_v6.7.3_universal.apk",
+                                   "size":  48397433,
+                                   "sha256":  "5060300d310f75b08ac47bda7de3d5b23b3b65307aaf5c97a93012bd2ec77e3c"
                                }
              }
 }
