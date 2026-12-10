@@ -1,27 +1,27 @@
 {
-    "versionName":  "6.7.4",
-    "versionCode":  280,
-    "tag":  "v6.7.4",
-    "publishedAt":  "2026-12-10T16:07:45+08:00",
-    "changelog":  "- 优化应用页「桌面音乐模块」：\n  1) 背景与边框改为完全透明，仅保留柔和文字阴影融于壁纸；\n  2) 接入应用页滚动收起状态，下翻查看更多应用时与时钟同步淡出并隐藏卸载，不再悬浮遮挡应用图标；\n- 新增应用页「继续观看」桌面模块（同样完全透明、随滚动隐藏、支持自由移动与显隐）：\n  1) 统一聚合最近看过的影视、动漫、短剧与红果短剧，展示封面、分类角标与观看进度条；\n  2) 点击卡片直接跳转全屏播放器续播上次分集与进度（影视/动漫命中直链缓存零等待起播，短剧/红果直接解析分集断点续播）；\n- 修复选择「长青SVIP音源」等洛雪脚本后仍回退网易云直连 30 秒试听的问题：\n  1) 播放「最近播放 / 收藏 / 榜单」曲目时优先采用当前选中的活跃音源（不再被历史 track.sourceKey 锁死在旧源）；\n  2) 洛雪脚本主解析超时放宽至 12 秒并补齐 3 档音质回退，同时严格拦截网易云 freeTrialInfo 30 秒 VIP 试听片段",
+    "versionName":  "6.7.5",
+    "versionCode":  281,
+    "tag":  "v6.7.5",
+    "publishedAt":  "2026-12-10T16:30:59+08:00",
+    "changelog":  "- 优化应用页「桌面音乐模块」与「继续观看模块」图标与焦点视觉：\n  1) 移动 / 确认 / 关闭按钮由文字替换为自绘矢量几何符号（四向十字箭头 / 勾选 / 对称叉号），风格与时钟完全统一；\n  2) 上一曲 / 播放暂停 / 下一曲改用像素级居中矢量符号 + 1:1 正圆形焦点框，并移除外层裁切，彻底消除遥控器聚焦播放按钮时的拉伸变形与边缘裁切",
     "apks":  {
                  "arm64-v8a":  {
-                                   "file":  "app_v6.7.4_arm64-v8a.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.7.4/app_v6.7.4_arm64-v8a.apk",
-                                   "size":  32623091,
-                                   "sha256":  "c2194e39dd025a250ecb0e4e97144343ba542a74b4137beaea50840d7fdd3080"
+                                   "file":  "app_v6.7.5_arm64-v8a.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.7.5/app_v6.7.5_arm64-v8a.apk",
+                                   "size":  32627187,
+                                   "sha256":  "9f93d8ea1eaebab5685f162652b1e96b41b4ed10e998f48340a0b30c5d41383d"
                                },
                  "armeabi-v7a":  {
-                                     "file":  "app_v6.7.4_armeabi-v7a.apk",
-                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.7.4/app_v6.7.4_armeabi-v7a.apk",
-                                     "size":  32172547,
-                                     "sha256":  "f96af4d18acc357b697817b42bee6eb71fa1362a450d326f7890f8a7209800e9"
+                                     "file":  "app_v6.7.5_armeabi-v7a.apk",
+                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.7.5/app_v6.7.5_armeabi-v7a.apk",
+                                     "size":  32176643,
+                                     "sha256":  "74f769b18f78c4e8a7ff3a4af5bd12d9347f9a87a7367f2ea4d76b7a226f4c59"
                                  },
                  "universal":  {
-                                   "file":  "app_v6.7.4_universal.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.7.4/app_v6.7.4_universal.apk",
-                                   "size":  48409721,
-                                   "sha256":  "51e7620fac7c147d40347cbfca1a5a2d3ca95c5bb931d48476d6ebdd10495174"
+                                   "file":  "app_v6.7.5_universal.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.7.5/app_v6.7.5_universal.apk",
+                                   "size":  48413817,
+                                   "sha256":  "c348144c18673e529915269af8f38065cfb39e8726297473897831c5ea0fa3bd"
                                }
              }
 }
