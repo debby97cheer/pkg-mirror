@@ -1,27 +1,27 @@
 {
-    "versionName":  "6.7.6",
-    "versionCode":  282,
-    "tag":  "v6.7.6",
-    "publishedAt":  "2026-12-10T16:58:28+08:00",
-    "changelog":  "- 修复平板（特别是 OPPO ColorOS Android 14+/17）与应用页动态壁纸叠加点歌时的界面假死与高输入延迟问题：\n  1) 非 TV 触屏平板/手机及 ColorOS Android 14+ 设备在自动画质下默认将航拍动态壁纸优选为 1080p H.264（并收紧缓冲至 16MB），避免 4K HEVC 占满 22 个 BLAST 缓冲槽引发 BufferQueueProducer TIMED_OUT 与 OplusColorPickFill 同步等待（仍支持在壁纸设置中手动指定 4K）；\n  2) 隐藏无头 JS 沙箱 WebView 切为软件渲染层并在首次初始化前让出当前触摸帧，避免与桌面 Vulkan 渲染管线抢资源导致掉帧；\n  3) 洛雪脚本沙箱（lx_prelude.js）在脚本已同步注册取流回调时 1.2 秒快速就绪（不再为失效更新检测接口干等 6.5 秒），并为连续失败的洛雪脚本增加 10 分钟自动冷却熔断（手动切换音源即时清零）",
+    "versionName":  "6.7.7",
+    "versionCode":  283,
+    "tag":  "v6.7.7",
+    "publishedAt":  "2026-12-11T15:44:54+08:00",
+    "changelog":  "- 全面整合与精简「设置」页面：\n  1) 左侧导航由 19 个零散页签整合收敛为 8 个清晰大类（影视与片源 / 阅读与音乐 / 播放与翻译 / 界面与桌面 / 网络与刮削 / 账号 / 存储与诊断 / 关于与更新），一屏尽览无需滚动，大类内通过顶部胶囊子页签快速切换；\n  2) 完整保留全部功能配置及原有跨页快捷跳转兼容，大幅删减播放、界面、导航、守护、元数据、片源、短剧、翻译与诊断日志等页面中的冗长介绍文字，观感更清爽直接",
     "apks":  {
                  "arm64-v8a":  {
-                                   "file":  "app_v6.7.6_arm64-v8a.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.7.6/app_v6.7.6_arm64-v8a.apk",
-                                   "size":  32627187,
-                                   "sha256":  "f4258452acca301cf92a569fa1b48aa96a9a62bd25c523c0604936dc34890746"
+                                   "file":  "app_v6.7.7_arm64-v8a.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.7.7/app_v6.7.7_arm64-v8a.apk",
+                                   "size":  32618995,
+                                   "sha256":  "e109a19c1a439de5affa99805f7518acf066f26ae63c21a5cc44e86cc37bc63b"
                                },
                  "armeabi-v7a":  {
-                                     "file":  "app_v6.7.6_armeabi-v7a.apk",
-                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.7.6/app_v6.7.6_armeabi-v7a.apk",
-                                     "size":  32176643,
-                                     "sha256":  "2915996cce4dacdf9a33fde1f9285f898370aff2ecffbab737b0b381f59425bb"
+                                     "file":  "app_v6.7.7_armeabi-v7a.apk",
+                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.7.7/app_v6.7.7_armeabi-v7a.apk",
+                                     "size":  32172547,
+                                     "sha256":  "68d2353e097ec63f9eb2bc71c3ac59d312d1a921f3feba68275b7a2112c4390b"
                                  },
                  "universal":  {
-                                   "file":  "app_v6.7.6_universal.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.7.6/app_v6.7.6_universal.apk",
-                                   "size":  48413817,
-                                   "sha256":  "be838006ae94feddfbbe854ec053cd31500076dfb4f629bb0388da881c7890d3"
+                                   "file":  "app_v6.7.7_universal.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.7.7/app_v6.7.7_universal.apk",
+                                   "size":  48405625,
+                                   "sha256":  "b576339deb833ca50438fd96fb1f5705610df7c2dc8786db312aebb10fea931f"
                                }
              }
 }
