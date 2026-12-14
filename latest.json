@@ -2,26 +2,26 @@
     "versionName":  "6.7.9",
     "versionCode":  285,
     "tag":  "v6.7.9",
-    "publishedAt":  "2026-12-14T11:15:34+08:00",
+    "publishedAt":  "2026-12-14T11:24:49+08:00",
     "changelog":  "- 直播模块新增纯原生「央视频」高清官方频道引擎（零 WebView、免失效 M3U）：\n  1) 完整移植央视频 Android 原生协议（QMF/JCE 目录 + cKey 4.2 签名 + chanll 动态挑战解算），直播页置顶新增「央视频 · CCTV」「央视频 · 卫视」共 46 个免登录官方 1080P/720P 频道；\n  2) 内置 24 小时自动续租本地 HLS 代理，突破 30 分钟鉴权过期限制，支持遥控器上下一步换台持续播放不断流；\n  3) 同步清理 1.28 万行旧自绘桌面与淘汰短剧源死代码，精简冷启动耗时。",
     "apks":  {
                  "arm64-v8a":  {
                                    "file":  "app_v6.7.9_arm64-v8a.apk",
                                    "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.7.9/app_v6.7.9_arm64-v8a.apk",
                                    "size":  32573939,
-                                   "sha256":  "3f0c6c64525b0afb28441658dc18b2a91ab253c46a8034db9a06cee35376a6f2"
+                                   "sha256":  "9bd57f277fe7abbd5d9c441456895a805a1ba56f0b0850c921971174c086786c"
                                },
                  "armeabi-v7a":  {
                                      "file":  "app_v6.7.9_armeabi-v7a.apk",
                                      "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.7.9/app_v6.7.9_armeabi-v7a.apk",
                                      "size":  32127491,
-                                     "sha256":  "27af892a2d060fa6687d360aee10f2249e81461fe7371fbb607ba83cdec1ce35"
+                                     "sha256":  "8bfd9f41d1d8e2ac404e1508e221852004b07be3eeaa024b22d54e1b4ed63bd2"
                                  },
                  "universal":  {
                                    "file":  "app_v6.7.9_universal.apk",
                                    "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.7.9/app_v6.7.9_universal.apk",
-                                   "size":  48360569,
-                                   "sha256":  "ef6cdcd9a3b721d59af776dbaf776ad1cc19ddf4f38ec09b338ebc9845e640f5"
+                                   "size":  48364665,
+                                   "sha256":  "a77eccca4c7f3b0cb4715c9ba4b055fe0d2283a2115eb6cd51af8905953450b0"
                                }
              }
 }
