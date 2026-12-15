@@ -1,27 +1,27 @@
 {
-    "versionName":  "6.8.0",
-    "versionCode":  286,
-    "tag":  "v6.8.0",
-    "publishedAt":  "2026-12-15T21:03:35+08:00",
-    "changelog":  "- 修复播放器「缓冲策略」修改后电视端仍固定显示 2 路预读的问题：\n  1) 移除低内存电视/盒子上强制将 HLS 并发预读上限压死为 2 路的硬限制，严格按用户选择的 2/3/4 路预读生效，并通过分级有界缓存预算（12/16/20MB）兼顾内存安全；\n  2) 同步包含央视频原生直播代理连续换台防崩加固与运营商节点兼容优化。",
+    "versionName":  "6.8.1",
+    "versionCode":  287,
+    "tag":  "v6.8.1",
+    "publishedAt":  "2026-12-15T21:47:26+08:00",
+    "changelog":  "- 优化 B 站观看视频返回交互：退出播放器或稿件详情页后保留原滚动位置与来源页面，并将遥控器焦点精准还原到原视频卡片；修复退出全屏播放器时顶栏自动抢焦点问题。\n- 修复抖音播放器遥控器右键无法快进的问题：← / → 恢复为支持连按叠加的快退/快进 10 秒并锁定右侧按钮防误入；按菜单键或长按确认键进入右侧功能按钮栏。",
     "apks":  {
                  "arm64-v8a":  {
-                                   "file":  "app_v6.8.0_arm64-v8a.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.0/app_v6.8.0_arm64-v8a.apk",
-                                   "size":  32573939,
-                                   "sha256":  "81674f8a9191bda6b9eab82e0c719ee9e0b9f4a28a392de8452eb460578b380b"
+                                   "file":  "app_v6.8.1_arm64-v8a.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.1/app_v6.8.1_arm64-v8a.apk",
+                                   "size":  32578035,
+                                   "sha256":  "d3abe9c486cae0c074d55591855096b062b2ecc8dcfe508ad51f1b70e9c4a9eb"
                                },
                  "armeabi-v7a":  {
-                                     "file":  "app_v6.8.0_armeabi-v7a.apk",
-                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.0/app_v6.8.0_armeabi-v7a.apk",
+                                     "file":  "app_v6.8.1_armeabi-v7a.apk",
+                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.1/app_v6.8.1_armeabi-v7a.apk",
                                      "size":  32127491,
-                                     "sha256":  "a4bf35d43068c20b5db94095a634b41d40e259d3e959987f541286ac154461e3"
+                                     "sha256":  "4eb05f8b705241d104d685d5c5c173bbd4ef4d70abe2e86cb8bfcb04b3a3230b"
                                  },
                  "universal":  {
-                                   "file":  "app_v6.8.0_universal.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.0/app_v6.8.0_universal.apk",
-                                   "size":  48360569,
-                                   "sha256":  "41a8f423a87520986f88257086f19837f394b5f053305664e9febdb9a9942a8f"
+                                   "file":  "app_v6.8.1_universal.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.1/app_v6.8.1_universal.apk",
+                                   "size":  48364665,
+                                   "sha256":  "6ada0523dc7af8f4aff269fc584ccc6bcb5b03d5d4ce8e25005ce9ad08fee6a3"
                                }
              }
 }
