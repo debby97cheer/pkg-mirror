@@ -1,27 +1,27 @@
 {
-    "versionName":  "6.7.9",
-    "versionCode":  285,
-    "tag":  "v6.7.9",
-    "publishedAt":  "2026-12-14T11:24:49+08:00",
-    "changelog":  "- 直播模块新增纯原生「央视频」高清官方频道引擎（零 WebView、免失效 M3U）：\n  1) 完整移植央视频 Android 原生协议（QMF/JCE 目录 + cKey 4.2 签名 + chanll 动态挑战解算），直播页置顶新增「央视频 · CCTV」「央视频 · 卫视」共 46 个免登录官方 1080P/720P 频道；\n  2) 内置 24 小时自动续租本地 HLS 代理，突破 30 分钟鉴权过期限制，支持遥控器上下一步换台持续播放不断流；\n  3) 同步清理 1.28 万行旧自绘桌面与淘汰短剧源死代码，精简冷启动耗时。",
+    "versionName":  "6.8.0",
+    "versionCode":  286,
+    "tag":  "v6.8.0",
+    "publishedAt":  "2026-12-15T21:03:35+08:00",
+    "changelog":  "- 修复播放器「缓冲策略」修改后电视端仍固定显示 2 路预读的问题：\n  1) 移除低内存电视/盒子上强制将 HLS 并发预读上限压死为 2 路的硬限制，严格按用户选择的 2/3/4 路预读生效，并通过分级有界缓存预算（12/16/20MB）兼顾内存安全；\n  2) 同步包含央视频原生直播代理连续换台防崩加固与运营商节点兼容优化。",
     "apks":  {
                  "arm64-v8a":  {
-                                   "file":  "app_v6.7.9_arm64-v8a.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.7.9/app_v6.7.9_arm64-v8a.apk",
+                                   "file":  "app_v6.8.0_arm64-v8a.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.0/app_v6.8.0_arm64-v8a.apk",
                                    "size":  32573939,
-                                   "sha256":  "9bd57f277fe7abbd5d9c441456895a805a1ba56f0b0850c921971174c086786c"
+                                   "sha256":  "81674f8a9191bda6b9eab82e0c719ee9e0b9f4a28a392de8452eb460578b380b"
                                },
                  "armeabi-v7a":  {
-                                     "file":  "app_v6.7.9_armeabi-v7a.apk",
-                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.7.9/app_v6.7.9_armeabi-v7a.apk",
+                                     "file":  "app_v6.8.0_armeabi-v7a.apk",
+                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.0/app_v6.8.0_armeabi-v7a.apk",
                                      "size":  32127491,
-                                     "sha256":  "8bfd9f41d1d8e2ac404e1508e221852004b07be3eeaa024b22d54e1b4ed63bd2"
+                                     "sha256":  "a4bf35d43068c20b5db94095a634b41d40e259d3e959987f541286ac154461e3"
                                  },
                  "universal":  {
-                                   "file":  "app_v6.7.9_universal.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.7.9/app_v6.7.9_universal.apk",
-                                   "size":  48364665,
-                                   "sha256":  "a77eccca4c7f3b0cb4715c9ba4b055fe0d2283a2115eb6cd51af8905953450b0"
+                                   "file":  "app_v6.8.0_universal.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.0/app_v6.8.0_universal.apk",
+                                   "size":  48360569,
+                                   "sha256":  "41a8f423a87520986f88257086f19837f394b5f053305664e9febdb9a9942a8f"
                                }
              }
 }
