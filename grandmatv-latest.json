@@ -1,13 +1,13 @@
 {
-    "versionName":  "1.0.6",
-    "versionCode":  7,
-    "tag":  "grandmatv-v1.0.6",
-    "publishedAt":  "2026-12-16T18:57:23+08:00",
-    "changelog":  "- 新增 CCTV11 戏曲、CCTV12 社会与法、CCTV14 少儿、CCTV15 音乐、CCTV17 农业农村失效自动切换多路国内 IPv4 兜底源（央视频原生 46 频道保持不变）；\n- 新增 Android 5.0+ 一键在线更新（启动静默检查 + 菜单手动检查 + 大字号下载进度 + SHA-256 校验与系统安装器自动兼容）。",
+    "versionName":  "1.0.7",
+    "versionCode":  8,
+    "tag":  "grandmatv-v1.0.7",
+    "publishedAt":  "2026-12-16T19:12:40+08:00",
+    "changelog":  "- 移除开机自动检查与自动更新弹窗，改为仅在频道抽屉手动点击「更新」时检查下载，彻底不打扰老人看电视；\n- 完整保留 CCTV11/12/14/15/17 多路自动兜底源与 Android 5.0+ 兼容。",
     "apk":  {
-                "file":  "grandmatv_v1.0.6.apk",
-                "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/grandmatv-v1.0.6/grandmatv_v1.0.6.apk",
-                "size":  1560708,
-                "sha256":  "c1dcc28de9b7455f04db4fc1d551c1d6d65f6bb2b623c0539c7fabc82523da40"
+                "file":  "grandmatv_v1.0.7.apk",
+                "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/grandmatv-v1.0.7/grandmatv_v1.0.7.apk",
+                "size":  1560360,
+                "sha256":  "da44ad77ea71d15055b34975f0a8cb0350425de336d44ac69c791f1ef4936312"
             }
 }
