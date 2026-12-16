@@ -1,27 +1,27 @@
 {
-    "versionName":  "6.8.2",
-    "versionCode":  288,
-    "tag":  "v6.8.2",
-    "publishedAt":  "2026-12-15T22:16:41+08:00",
-    "changelog":  "- 全面修复音乐源无法播放及 B 站兜底错歌/歌词不同步问题：\n  1) 升级内置音乐源为 GitHub 实测 100% 可播的 6 个高速源（HYWmusic v1.3.2、星尘 v1.1.0、栖弦 Dev1.1.2、椰子 春·清明、Dialen v1.0.12、fish_music），清理 50+ 失效旧源并自动平滑迁移默认源；\n  2) 修复洛雪 JS 网络桥不支持 HEAD 与丢失 content-length/content-range/location 响应头的底层 Bug，新增音频流轻验真拦截 HTML 假链与 30 秒试听；\n  3) 重构为多音乐源优先竞速 + 严格时长/标题筛选 B 站纯音频兜底，拒绝超长合集与剧情 MV，显著改善错歌与歌词不同步。",
+    "versionName":  "6.8.3",
+    "versionCode":  289,
+    "tag":  "v6.8.3",
+    "publishedAt":  "2026-12-16T21:19:19+08:00",
+    "changelog":  "Routine maintenance and stability improvements.",
     "apks":  {
                  "arm64-v8a":  {
-                                   "file":  "app_v6.8.2_arm64-v8a.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.2/app_v6.8.2_arm64-v8a.apk",
-                                   "size":  31955370,
-                                   "sha256":  "aeab18fce4ef5956ba3f85ef6ae7781e421ea9cbf2a83400a6e61771bcfc6a82"
+                                   "file":  "app_v6.8.3_arm64-v8a.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.3/app_v6.8.3_arm64-v8a.apk",
+                                   "size":  31967658,
+                                   "sha256":  "efc0743c303cc89ea40eea28c15181b354248d09e7aa2e733af7fea3c1b941af"
                                },
                  "armeabi-v7a":  {
-                                     "file":  "app_v6.8.2_armeabi-v7a.apk",
-                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.2/app_v6.8.2_armeabi-v7a.apk",
-                                     "size":  31504826,
-                                     "sha256":  "7354840ae260e075216c79b90742d5f8f6068079fa2b9cb87fbad1b8fd8badcb"
+                                     "file":  "app_v6.8.3_armeabi-v7a.apk",
+                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.3/app_v6.8.3_armeabi-v7a.apk",
+                                     "size":  31517114,
+                                     "sha256":  "cbb5af0aaec901b46252f8cbc216b49b7a691107ee1a515296d3fa7fbf907302"
                                  },
                  "universal":  {
-                                   "file":  "app_v6.8.2_universal.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.2/app_v6.8.2_universal.apk",
-                                   "size":  47742000,
-                                   "sha256":  "f813fd22ddfa8e456030166c01036b1c786487e0d6284ef8959ab833cfa42b30"
+                                   "file":  "app_v6.8.3_universal.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.3/app_v6.8.3_universal.apk",
+                                   "size":  47754288,
+                                   "sha256":  "02709c3a7f7642bc31d6c3fb76cc1feb6b37873341c1f4cee45408b4dcfe33ce"
                                }
              }
 }
