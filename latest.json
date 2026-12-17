@@ -1,27 +1,27 @@
 {
-    "versionName":  "6.8.3",
-    "versionCode":  289,
-    "tag":  "v6.8.3",
-    "publishedAt":  "2026-12-16T21:19:19+08:00",
-    "changelog":  "Routine maintenance and stability improvements.",
+    "versionName":  "6.8.4",
+    "versionCode":  290,
+    "tag":  "v6.8.4",
+    "publishedAt":  "2026-12-17T09:14:26+08:00",
+    "changelog":  "- 修复小米安卓 6.0 电视在线更新报错 No Activity found：完善 Root/本地 ADB 自动静默升级优先链路，Android 5/6 回退 file:// 公开路径安装并补充 PackageInstaller 会话兜底；\n- 彻底修复动漫详情页焦点无法下移问题（进入详情页自动聚焦播放按钮、顶栏焦点重注册、线路/选集/简介/标签/话数/角色/关联条目全区块滚动桥接）；\n- Olbyine 音乐新增手机端高颜值适配与丰富功能：\n  1) 手机竖屏专属底部悬浮 5 栏 Dock + 顶部常驻绿点音源状态胶囊，一眼切源与一键全测速；\n  2) 发现页新增每日推荐、私人漫游 FM、多平台音源与网易云红心 4 大渐变快捷卡及歌单场景分类筛选；\n  3) 沉浸播放页支持手机三态切换（封面/歌词/详情）、睡眠定时、0.75x~1.5x 倍速、播中一键换源重播与双语歌词字号切换",
     "apks":  {
                  "arm64-v8a":  {
-                                   "file":  "app_v6.8.3_arm64-v8a.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.3/app_v6.8.3_arm64-v8a.apk",
-                                   "size":  31967658,
-                                   "sha256":  "efc0743c303cc89ea40eea28c15181b354248d09e7aa2e733af7fea3c1b941af"
+                                   "file":  "app_v6.8.4_arm64-v8a.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.4/app_v6.8.4_arm64-v8a.apk",
+                                   "size":  31992234,
+                                   "sha256":  "0cdd1b1ff6cb4a5ce0d98e5a5d9d97951fe07d39f86a71a6c4c604e2ba14d9bc"
                                },
                  "armeabi-v7a":  {
-                                     "file":  "app_v6.8.3_armeabi-v7a.apk",
-                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.3/app_v6.8.3_armeabi-v7a.apk",
-                                     "size":  31517114,
-                                     "sha256":  "cbb5af0aaec901b46252f8cbc216b49b7a691107ee1a515296d3fa7fbf907302"
+                                     "file":  "app_v6.8.4_armeabi-v7a.apk",
+                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.4/app_v6.8.4_armeabi-v7a.apk",
+                                     "size":  31545786,
+                                     "sha256":  "8cf92ef9f9112227c285c526f5a50a5cf429f295f9d535f1ce38163efb500d18"
                                  },
                  "universal":  {
-                                   "file":  "app_v6.8.3_universal.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.3/app_v6.8.3_universal.apk",
-                                   "size":  47754288,
-                                   "sha256":  "02709c3a7f7642bc31d6c3fb76cc1feb6b37873341c1f4cee45408b4dcfe33ce"
+                                   "file":  "app_v6.8.4_universal.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.4/app_v6.8.4_universal.apk",
+                                   "size":  47778864,
+                                   "sha256":  "fde063c1e4b9eb36af4b59ac8c547de36bf2d8d02e057437ff8a7fa6820421c5"
                                }
              }
 }
