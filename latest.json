@@ -1,27 +1,27 @@
 {
-    "versionName":  "6.8.5",
-    "versionCode":  291,
-    "tag":  "v6.8.5",
-    "publishedAt":  "2026-12-17T10:06:53+08:00",
-    "changelog":  "- Olbyine 1.5 全量视觉与沉浸能力升级（100% 净室原创，TV 端与手机端横竖屏全自动装备）：\n  1) 全屏歌词增强：原生逐字扫光开关、间奏三点呼吸动画、中英文混排间距、长按歌词多选摘录并一键复制（含出处，自动过滤词曲制作行）；\n  2) MV 歌词 18 种动画风格全数实装（流光/倾诉/心象/云阶/浮名/回环/群唱/莫奈/时计/花火/隐喻/雾笺/镜台/町景/静止/绘光/商籁/凝彩）+ 6 种氛围背景 + 智能动感 + 横屏纯净满屏；\n  3) 播放页四态舞台（玻璃封面 / 无边界渐隐全屏封面 / MV 歌词 / 详情换源）+ 5 种音乐可视化（环形/条形/镜像/波形/点阵）+ 封面原图预览 + 固定随机播放队列顺序；\n  4) 新增锁屏播放界面（16 种锁屏样式，双击空白切换）与纯黑 OLED 防烧屏息屏显示（AOD），支持开关自动触发与播放页一键预览/作电视音乐屏保",
+    "versionName":  "6.8.6",
+    "versionCode":  292,
+    "tag":  "v6.8.6",
+    "publishedAt":  "2026-12-17T10:36:05+08:00",
+    "changelog":  "- 修复音乐全屏播放/歌词页与全局顶部 Tab 导航栏重叠：进入音乐全屏播放页默认彻底隐藏顶栏且不再误召唤；\n- 修复音乐播放页右侧「锁屏/息屏」「MV 控制」「换源」「定时」「队列」抽屉遥控器焦点无法移入的问题（自动接管焦点并隔离底层）；\n- 锁屏播放与纯黑息屏 AOD 视觉纯净升级：移除突兀的底部控制按钮栏，改为全遥控器原生按键操控（短按确认暂停/播放、长按确认红心收藏、上下切歌、左右快进退 10 秒、菜单/双击换 16 种样式、返回解锁退出）+ 轻柔浮标提示",
     "apks":  {
                  "arm64-v8a":  {
-                                   "file":  "app_v6.8.5_arm64-v8a.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.5/app_v6.8.5_arm64-v8a.apk",
+                                   "file":  "app_v6.8.6_arm64-v8a.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.6/app_v6.8.6_arm64-v8a.apk",
                                    "size":  32057770,
-                                   "sha256":  "1b2f63ace3edf9f63ca8e88c02eb1f2223d53d927152af6c2f2bcd5a5aa18792"
+                                   "sha256":  "6dd4264d2fef9f3c92ce3795010e35d3627dde20a6b39a40d63a1db7cbc6c9fc"
                                },
                  "armeabi-v7a":  {
-                                     "file":  "app_v6.8.5_armeabi-v7a.apk",
-                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.5/app_v6.8.5_armeabi-v7a.apk",
-                                     "size":  31611322,
-                                     "sha256":  "b5f4604773c8850ebfa690f2dac4cd02d6b06efab2b9210b2ba8e841f608f67a"
+                                     "file":  "app_v6.8.6_armeabi-v7a.apk",
+                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.6/app_v6.8.6_armeabi-v7a.apk",
+                                     "size":  31607226,
+                                     "sha256":  "c2cdd36d8252f444dd8de847f7da19992f8b436bc2bbc944377b689585e3ffeb"
                                  },
                  "universal":  {
-                                   "file":  "app_v6.8.5_universal.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.5/app_v6.8.5_universal.apk",
+                                   "file":  "app_v6.8.6_universal.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.6/app_v6.8.6_universal.apk",
                                    "size":  47844400,
-                                   "sha256":  "d91e085fd74e442d59e0102751b32fc2c1002f6942de57c7eb8100ba2167fef1"
+                                   "sha256":  "3aa953a6d73f79f7c1d2ddc07b0bacd279b1c66df291a847d2f5ab27a722be4c"
                                }
              }
 }
