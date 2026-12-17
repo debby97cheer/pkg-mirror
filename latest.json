@@ -1,27 +1,27 @@
 {
-    "versionName":  "6.8.6",
-    "versionCode":  292,
-    "tag":  "v6.8.6",
-    "publishedAt":  "2026-12-17T10:36:05+08:00",
-    "changelog":  "- 修复音乐全屏播放/歌词页与全局顶部 Tab 导航栏重叠：进入音乐全屏播放页默认彻底隐藏顶栏且不再误召唤；\n- 修复音乐播放页右侧「锁屏/息屏」「MV 控制」「换源」「定时」「队列」抽屉遥控器焦点无法移入的问题（自动接管焦点并隔离底层）；\n- 锁屏播放与纯黑息屏 AOD 视觉纯净升级：移除突兀的底部控制按钮栏，改为全遥控器原生按键操控（短按确认暂停/播放、长按确认红心收藏、上下切歌、左右快进退 10 秒、菜单/双击换 16 种样式、返回解锁退出）+ 轻柔浮标提示",
+    "versionName":  "6.8.7",
+    "versionCode":  293,
+    "tag":  "v6.8.7",
+    "publishedAt":  "2026-12-17T11:03:23+08:00",
+    "changelog":  "- 修复音乐全屏播放页顶部遥控器焦点卡在「返回」无法右移至「玻璃封面 / 全屏封面 / MV 歌词 / 锁屏」等按钮的问题（顶栏与 MV 二级栏改为统一无断层横向滚动容器）",
     "apks":  {
                  "arm64-v8a":  {
-                                   "file":  "app_v6.8.6_arm64-v8a.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.6/app_v6.8.6_arm64-v8a.apk",
+                                   "file":  "app_v6.8.7_arm64-v8a.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.7/app_v6.8.7_arm64-v8a.apk",
                                    "size":  32057770,
-                                   "sha256":  "6dd4264d2fef9f3c92ce3795010e35d3627dde20a6b39a40d63a1db7cbc6c9fc"
+                                   "sha256":  "fd04e996dff5ec1269fbad0ddffb93ca8680c10685aef5c405d9f325872a434d"
                                },
                  "armeabi-v7a":  {
-                                     "file":  "app_v6.8.6_armeabi-v7a.apk",
-                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.6/app_v6.8.6_armeabi-v7a.apk",
+                                     "file":  "app_v6.8.7_armeabi-v7a.apk",
+                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.7/app_v6.8.7_armeabi-v7a.apk",
                                      "size":  31607226,
-                                     "sha256":  "c2cdd36d8252f444dd8de847f7da19992f8b436bc2bbc944377b689585e3ffeb"
+                                     "sha256":  "3d34632a4a3ecd6bf42d49c93e97d4978b4e94a44d30ce5f59686fd26b293dfe"
                                  },
                  "universal":  {
-                                   "file":  "app_v6.8.6_universal.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.6/app_v6.8.6_universal.apk",
+                                   "file":  "app_v6.8.7_universal.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.7/app_v6.8.7_universal.apk",
                                    "size":  47844400,
-                                   "sha256":  "3aa953a6d73f79f7c1d2ddc07b0bacd279b1c66df291a847d2f5ab27a722be4c"
+                                   "sha256":  "4943bcbe4efbf6e577a29c5b317e59d0d5049f38265b914afd622f12cde916f0"
                                }
              }
 }
