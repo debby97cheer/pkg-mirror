@@ -1,13 +1,13 @@
 {
-    "versionName":  "1.0.10",
-    "versionCode":  11,
-    "tag":  "grandmatv-v1.0.10",
-    "publishedAt":  "2026-12-21T11:45:26+08:00",
-    "changelog":  "1. 相邻频道静默预热 + 3 分钟热会话复用（看 CCTV13 时自动后台预热 CCTV12/14，切到 CCTV12/11 零等待秒切秒播）；2. CCTV11/12/14/15/17 兜底源升级多线程并发竞速探活，首个可用节点秒胜，彻底消除串行超时等待；3. 收紧咪咕单次取流超时至 5 秒并缩短切台防抖至 140ms。",
+    "versionName":  "1.0.11",
+    "versionCode":  12,
+    "tag":  "grandmatv-v1.0.11",
+    "publishedAt":  "2026-12-21T11:56:09+08:00",
+    "changelog":  "1. 央视切咪咕频道（CCTV11/12/14/15/17）秒切秒播：缓存展开后的子 01.m3u8 直链跳过 GSLB Master 二次跳转；2. 相邻台起播首片 TS 预取进本机内存（消费即释放），切台 10ms 吐出 2.5MB 首片；3. 起播亮屏阈值降至 500ms（保持播放后 12-30s 抗抖动大水池），开机静默预热全部 5 个咪咕台直链。",
     "apk":  {
-                "file":  "grandmatv_v1.0.10.apk",
-                "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/grandmatv-v1.0.10/grandmatv_v1.0.10.apk",
-                "size":  1563372,
-                "sha256":  "a0866cd59b795f2313cac03630beebb38e28aa0c8c510282a913158a71757d38"
+                "file":  "grandmatv_v1.0.11.apk",
+                "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/grandmatv-v1.0.11/grandmatv_v1.0.11.apk",
+                "size":  1565291,
+                "sha256":  "1c8fd80c648cb5110c28cbc75f8fdf575cffc3c10fd45ac493310f52d6797e8b"
             }
 }
