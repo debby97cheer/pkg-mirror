@@ -1,13 +1,13 @@
 {
-    "versionName":  "1.0.8",
-    "versionCode":  9,
-    "tag":  "grandmatv-v1.0.8",
-    "publishedAt":  "2026-12-16T20:43:47+08:00",
-    "changelog":  "- 修复老电视部分频道（如 CCTV10）因系统时钟漂移或单档位校验返回 code=12 导致取流失败的问题：自动清缓存重校服务器时间（含 HTTP Date 响应头兜底）并尝试其他清晰度档位；\n- 完整保留 CCTV11/12/14/15/17 多路兜底、手动检查更新与 Android 5.0+ 兼容。",
+    "versionName":  "1.0.9",
+    "versionCode":  10,
+    "tag":  "grandmatv-v1.0.9",
+    "publishedAt":  "2026-12-21T11:13:26+08:00",
+    "changelog":  "1. 修复无法解析域名 liveinfo.ysp.cctv.cn：新增零 TLS 依赖的 UDP 53 公共 DNS 直连（223.5.5.5/119.29.29.29/114.114.114.114）与历史 IP 兜底缓存；2. 直播缓冲水池扩容至 12-30 秒并配置 10 秒安全直播偏移，大幅减少老电视卡顿；3. 令牌到期前 2 分钟后台静默预续签；4. 播放中短暂缓冲前 3.5 秒静默消化，消除居中半透明黑框闪烁。",
     "apk":  {
-                "file":  "grandmatv_v1.0.8.apk",
-                "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/grandmatv-v1.0.8/grandmatv_v1.0.8.apk",
-                "size":  1560190,
-                "sha256":  "0be81f08032e7615fccedd84e6e7443457613d6b7dd8fc5e5fdb1633a156e673"
+                "file":  "grandmatv_v1.0.9.apk",
+                "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/grandmatv-v1.0.9/grandmatv_v1.0.9.apk",
+                "size":  1561635,
+                "sha256":  "8d1eff0ae3656d03d0f8b00d4ef80b00b4f6e2702878a68d2ebe1a5e6592b105"
             }
 }
