@@ -1,27 +1,27 @@
 {
-    "versionName":  "6.8.9",
-    "versionCode":  295,
-    "tag":  "v6.8.9",
-    "publishedAt":  "2026-12-21T17:17:12+08:00",
-    "changelog":  "同步上游 hongguoTV v0.37.7 内核：1. 分集优先读取官方目录接口，修复红果短剧只显示 3 集的问题；2. 修复验证码与取址形态矩阵导致的播放提示限流问题。",
+    "versionName":  "6.8.10",
+    "versionCode":  296,
+    "tag":  "v6.8.10",
+    "publishedAt":  "2026-12-22T14:58:33+08:00",
+    "changelog":  "修复进入「设置 → 阅读与音乐 → 音乐源」时因嵌套滚动容器（verticalScroll 内嵌 LazyColumn）导致的闪退问题，并将导入 .js 音源输入框升级为独立全屏弹窗。",
     "apks":  {
                  "arm64-v8a":  {
-                                   "file":  "app_v6.8.9_arm64-v8a.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.9/app_v6.8.9_arm64-v8a.apk",
-                                   "size":  28708071,
-                                   "sha256":  "3498e35c75e89263f778d12d7ce74686f597897a1cb1451d0da93f89b617f065"
+                                   "file":  "app_v6.8.10_arm64-v8a.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.10/app_v6.8.10_arm64-v8a.apk",
+                                   "size":  28709649,
+                                   "sha256":  "402ba5e82acd01b2ee54df1b952a7f151cf7adb9cdcafde3075a28a7847ec454"
                                },
                  "armeabi-v7a":  {
-                                     "file":  "app_v6.8.9_armeabi-v7a.apk",
-                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.9/app_v6.8.9_armeabi-v7a.apk",
-                                     "size":  28068982,
-                                     "sha256":  "ec9566e2ced6463782e02fc2f433cb0585e9de9156c294bdca016b490bcb283b"
+                                     "file":  "app_v6.8.10_armeabi-v7a.apk",
+                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.10/app_v6.8.10_armeabi-v7a.apk",
+                                     "size":  28070569,
+                                     "sha256":  "de410e9e4bf462b55e5ac4236c2edd497ae9bfbc57e391207fc2078e89c27e26"
                                  },
                  "universal":  {
-                                   "file":  "app_v6.8.9_universal.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.9/app_v6.8.9_universal.apk",
-                                   "size":  40929305,
-                                   "sha256":  "ce51864029ceb841a5ce4f240b562365b65fc28f7a3f15b18b8a6ad72a88767c"
+                                   "file":  "app_v6.8.10_universal.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.10/app_v6.8.10_universal.apk",
+                                   "size":  40930898,
+                                   "sha256":  "ea963de59997937311355431af147922265aac84cacbd1333c34d2595c6bdd31"
                                }
              }
 }
