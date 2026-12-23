@@ -1,27 +1,27 @@
 {
-    "versionName":  "6.8.10",
-    "versionCode":  296,
-    "tag":  "v6.8.10",
-    "publishedAt":  "2026-12-22T14:58:33+08:00",
-    "changelog":  "修复进入「设置 → 阅读与音乐 → 音乐源」时因嵌套滚动容器（verticalScroll 内嵌 LazyColumn）导致的闪退问题，并将导入 .js 音源输入框升级为独立全屏弹窗。",
+    "versionName":  "6.8.11",
+    "versionCode":  297,
+    "tag":  "v6.8.11",
+    "publishedAt":  "2026-12-23T11:19:34+08:00",
+    "changelog":  "1. Android 14 真·系统壁纸透底（windowShowWallpaper + 静态壁纸自动同步系统 ImageWallpaper + 新增设置开关），消除 QuickStep 手势返回闪黑与双壁纸跳帧；2. 原生 Edge-to-Edge 透明导航栏消除底部 48px 黑底；3. 修复 Android 14 Direct Boot 解锁前 CE 存储启动崩溃；4. 补全标准 Home 清单 clearTaskOnLaunch 并修复切回应用 Tab 自动展开全部应用问题。",
     "apks":  {
                  "arm64-v8a":  {
-                                   "file":  "app_v6.8.10_arm64-v8a.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.10/app_v6.8.10_arm64-v8a.apk",
-                                   "size":  28709649,
-                                   "sha256":  "402ba5e82acd01b2ee54df1b952a7f151cf7adb9cdcafde3075a28a7847ec454"
+                                   "file":  "app_v6.8.11_arm64-v8a.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.11/app_v6.8.11_arm64-v8a.apk",
+                                   "size":  28707033,
+                                   "sha256":  "5cea484de1e462a4188167c592ae2b80cb855f341e684f90097c6b4ea8f30f7c"
                                },
                  "armeabi-v7a":  {
-                                     "file":  "app_v6.8.10_armeabi-v7a.apk",
-                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.10/app_v6.8.10_armeabi-v7a.apk",
-                                     "size":  28070569,
-                                     "sha256":  "de410e9e4bf462b55e5ac4236c2edd497ae9bfbc57e391207fc2078e89c27e26"
+                                     "file":  "app_v6.8.11_armeabi-v7a.apk",
+                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.11/app_v6.8.11_armeabi-v7a.apk",
+                                     "size":  28067946,
+                                     "sha256":  "63b77703e8722fb81f2d1664ee309d733be8d85adfc4914dd4a2ffb9443f687e"
                                  },
                  "universal":  {
-                                   "file":  "app_v6.8.10_universal.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.10/app_v6.8.10_universal.apk",
-                                   "size":  40930898,
-                                   "sha256":  "ea963de59997937311355431af147922265aac84cacbd1333c34d2595c6bdd31"
+                                   "file":  "app_v6.8.11_universal.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.11/app_v6.8.11_universal.apk",
+                                   "size":  40928268,
+                                   "sha256":  "5512fa33829894612af8cf3cd458e482af75d757d85d8520a580c6af1b5a0b9e"
                                }
              }
 }
