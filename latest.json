@@ -1,27 +1,27 @@
 {
-    "versionName":  "6.8.13",
-    "versionCode":  299,
-    "tag":  "v6.8.13",
-    "publishedAt":  "2026-12-23T14:21:01+08:00",
-    "changelog":  "1. 同步上游 aerial-tv 至 v2.34（含小米儿童桌面返回修复、安卓 6 航拍壁纸断点续播、TCL/海尔/雷鸟机型适配、外置 ARC 音响音量与背光控制）；2. 修复带电池设备（平板/带屏音响）插 USB 或充电器时隐藏电量的问题，按真实电池电压/温度/电芯特征识别并在状态胶囊显示电量百分比与充电图标。",
+    "versionName":  "6.8.14",
+    "versionCode":  300,
+    "tag":  "v6.8.14",
+    "publishedAt":  "2026-12-24T14:36:09+08:00",
+    "changelog":  "红果 Tab 全新 Compose 原生重构：1. 顶部榜单/分类胶囊（推荐榜/热播榜/漫剧榜/AI剧榜/真人剧/漫剧/AI剧/我的）+ 右侧醒目搜索；2. 5 列竖版海报瀑布流无限下拉加载到底，带第 1-3 名暖橙排名角标与热度/集数；3. 右侧滑出多维筛选抽屉；4. 20 集分组剧集详情页，直接接入全屏 Media3 播放器、自动连播下一集与桌面继续观看。",
     "apks":  {
                  "arm64-v8a":  {
-                                   "file":  "app_v6.8.13_arm64-v8a.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.13/app_v6.8.13_arm64-v8a.apk",
-                                   "size":  28729667,
-                                   "sha256":  "49c5640ed1ad2cbdfda583a772af9e3c6c3459b36ca58f01fd967bae6483187b"
+                                   "file":  "app_v6.8.14_arm64-v8a.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.14/app_v6.8.14_arm64-v8a.apk",
+                                   "size":  28101859,
+                                   "sha256":  "505b048435e49e1865bcf942274b9046defb956d420ffb4a7f8d8b26ee4e806f"
                                },
                  "armeabi-v7a":  {
-                                     "file":  "app_v6.8.13_armeabi-v7a.apk",
-                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.13/app_v6.8.13_armeabi-v7a.apk",
-                                     "size":  28090582,
-                                     "sha256":  "328d8a7a1f63b913a6f1c57c2e627279de82110d8f03e7c46c885e12941bb745"
+                                     "file":  "app_v6.8.14_armeabi-v7a.apk",
+                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.14/app_v6.8.14_armeabi-v7a.apk",
+                                     "size":  27462778,
+                                     "sha256":  "b691618395217a251dc8fb04a610cb84f9f3ad4f3c7bf07670e36a77dd06d4eb"
                                  },
                  "universal":  {
-                                   "file":  "app_v6.8.13_universal.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.13/app_v6.8.13_universal.apk",
-                                   "size":  40950900,
-                                   "sha256":  "6bcbac5362e95f42beac498a039a4ad070fac55a50f4c02042df89e5def4f8b1"
+                                   "file":  "app_v6.8.14_universal.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.14/app_v6.8.14_universal.apk",
+                                   "size":  40323102,
+                                   "sha256":  "c41e477d6ef8ba0d32d7cb8fcb4fdf51d52eb8e265bf7fd3fe9ada180f58cd6b"
                                }
              }
 }
