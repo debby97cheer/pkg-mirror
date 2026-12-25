@@ -1,27 +1,27 @@
 {
-    "versionName":  "6.8.19",
-    "versionCode":  305,
-    "tag":  "v6.8.19",
-    "publishedAt":  "2026-12-25T09:39:35+08:00",
-    "changelog":  "同步上游 7.4.7.32 V5 签名信封与单集取流请求（field21=369 + 完整设备信封），彻底修复红果短剧起播报官方接口限流无法播放；修复红果页顶部导航栏按方向键下无法移焦进入内容/详情页的问题",
+    "versionName":  "6.8.20",
+    "versionCode":  306,
+    "tag":  "v6.8.20",
+    "publishedAt":  "2026-12-25T11:33:57+08:00",
+    "changelog":  "修复红果页榜单胶囊下移焦点跳过筛选/刷新按钮；优化资源库 WebView UA 并持久化 Cloudflare 验证 Cookie；修复 WeBox detail 传参及异常透传（解决 ONE一个误报线路已变化）并支持自动合并 WebView Cookie；内置多多/蒙太奇/MemoJav v1.8.1/咪咕直播脚本并升级自动覆盖释放",
     "apks":  {
                  "arm64-v8a":  {
-                                   "file":  "app_v6.8.19_arm64-v8a.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.19/app_v6.8.19_arm64-v8a.apk",
-                                   "size":  28104512,
-                                   "sha256":  "8ee3a3421c5f7f5bd36dba26ec1bdeef8ec03826d50fa4cc6b52f3171e512280"
+                                   "file":  "app_v6.8.20_arm64-v8a.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.20/app_v6.8.20_arm64-v8a.apk",
+                                   "size":  28157297,
+                                   "sha256":  "7f3e261d3a76015477324b961cab9fa37589d24cb961b1c0f1f21193109745c9"
                                },
                  "armeabi-v7a":  {
-                                     "file":  "app_v6.8.19_armeabi-v7a.apk",
-                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.19/app_v6.8.19_armeabi-v7a.apk",
-                                     "size":  27465435,
-                                     "sha256":  "998d68e76bc12c22998e71e7b30e8345dbf2276bfc0f45f634b87b65c78169b5"
+                                     "file":  "app_v6.8.20_armeabi-v7a.apk",
+                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.20/app_v6.8.20_armeabi-v7a.apk",
+                                     "size":  27518208,
+                                     "sha256":  "1fda8b96cdcb028b1e12345ef62d4311de9ab548fb99b2ee4e688b4e6221837d"
                                  },
                  "universal":  {
-                                   "file":  "app_v6.8.19_universal.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.19/app_v6.8.19_universal.apk",
-                                   "size":  40325763,
-                                   "sha256":  "dab8e0604585a666da96352e52389a81f3610451a92e32a2e25d2040db7094ba"
+                                   "file":  "app_v6.8.20_universal.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.20/app_v6.8.20_universal.apk",
+                                   "size":  40378532,
+                                   "sha256":  "efa3015fe7f4547928d1d53cc4ea435d42509682a60c8518abc94a6cf8b456c3"
                                }
              }
 }
