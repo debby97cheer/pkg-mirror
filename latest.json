@@ -1,27 +1,27 @@
 {
-    "versionName":  "6.8.22",
-    "versionCode":  308,
-    "tag":  "v6.8.22",
-    "publishedAt":  "2026-12-25T14:55:13+08:00",
-    "changelog":  "彻底修复竖屏平板（如1000dp宽）及手机界面下导航栏向左/向右出界显示不全的问题：竖屏强制走全宽可横滑顶栏并忽略横屏偏移；横屏横向微调限制在剩余空白宽度内，任何微调值都不会把 Tab 推出屏幕外",
+    "versionName":  "6.8.23",
+    "versionCode":  309,
+    "tag":  "v6.8.23",
+    "publishedAt":  "2026-12-25T15:20:20+08:00",
+    "changelog":  "恢复导航栏上下左右自由移动，不再锁死；横屏与竖屏/手机模式各自独立保存位置微调，旋转或切换界面模式互不串扰也不会推出屏幕外",
     "apks":  {
                  "arm64-v8a":  {
-                                   "file":  "app_v6.8.22_arm64-v8a.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.22/app_v6.8.22_arm64-v8a.apk",
-                                   "size":  28162650,
-                                   "sha256":  "0c3c90751f896aafa615bfb6219a62138c8625a64d621f5f109798f2c452e49d"
+                                   "file":  "app_v6.8.23_arm64-v8a.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.23/app_v6.8.23_arm64-v8a.apk",
+                                   "size":  28162512,
+                                   "sha256":  "c5a91154bdf585f620791eaece11dc641b15408bca1bdfcda0cddd61822c37b3"
                                },
                  "armeabi-v7a":  {
-                                     "file":  "app_v6.8.22_armeabi-v7a.apk",
-                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.22/app_v6.8.22_armeabi-v7a.apk",
-                                     "size":  27523579,
-                                     "sha256":  "2db728512aa98d974d1773d00ee94cfc39e771a43e65946c59e47d1cc1d051e0"
+                                     "file":  "app_v6.8.23_armeabi-v7a.apk",
+                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.23/app_v6.8.23_armeabi-v7a.apk",
+                                     "size":  27523446,
+                                     "sha256":  "d3d581f69c2a777f01f8be87607c0fc24078b1a0a808be21b2fbec23e75e3d96"
                                  },
                  "universal":  {
-                                   "file":  "app_v6.8.22_universal.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.22/app_v6.8.22_universal.apk",
-                                   "size":  40383896,
-                                   "sha256":  "5b46007f8e7569bd81881b72c3d585964bd8e76d6ede5f074f618198d42da0a9"
+                                   "file":  "app_v6.8.23_universal.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.23/app_v6.8.23_universal.apk",
+                                   "size":  40383755,
+                                   "sha256":  "0068d90acb2933979310ab33142807b2ca3410a5a4336586b583f1d353e014b6"
                                }
              }
 }
