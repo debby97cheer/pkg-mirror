@@ -1,27 +1,27 @@
 {
-    "versionName":  "6.8.26",
-    "versionCode":  312,
-    "tag":  "v6.8.26",
-    "publishedAt":  "2026-12-26T13:23:55+08:00",
-    "changelog":  "深度优化 N1 等低配盒子影片详情页流畅度：SourceFinder 新增并发限流（低配 4 路），进详情页错峰 450ms 优先保障海报/演员/预告片加载，搜源回调 350ms 批量合并刷新防主线程掉帧，低配跳过进页自动全量测速",
+    "versionName":  "6.8.27",
+    "versionCode":  313,
+    "tag":  "v6.8.27",
+    "publishedAt":  "2026-12-26T14:17:43+08:00",
+    "changelog":  "全局多 Tab 低配性能优化（全局搜索 CmsSearch 并发限流、豆瓣缺图低配 3 路限流、直播后台测速低配 HTTP 4 路 / WeBox 1 路、抖音低配单路预加载）；动漫 Tab 接入 GrahamZen/izuko-tv 的 13 个内置 Kazumi 动漫源并升级 Izuko 风格「因为你喜欢」推荐行与探索海报墙",
     "apks":  {
                  "arm64-v8a":  {
-                                   "file":  "app_v6.8.26_arm64-v8a.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.26/app_v6.8.26_arm64-v8a.apk",
-                                   "size":  28177698,
-                                   "sha256":  "9ded7bcac37da80142ce0deb6eb28b79ab1ef3654b1c39b3df15a566a7fd6406"
+                                   "file":  "app_v6.8.27_arm64-v8a.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.27/app_v6.8.27_arm64-v8a.apk",
+                                   "size":  28184375,
+                                   "sha256":  "e40262142bbe17b522ca921030e54a6ac3dc3e06d139b8563279b5f3338976a1"
                                },
                  "armeabi-v7a":  {
-                                     "file":  "app_v6.8.26_armeabi-v7a.apk",
-                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.26/app_v6.8.26_armeabi-v7a.apk",
-                                     "size":  27538623,
-                                     "sha256":  "f2881651fc718ba69864e086dff30c1f87039b54753a668d97762ae25f353fe7"
+                                     "file":  "app_v6.8.27_armeabi-v7a.apk",
+                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.27/app_v6.8.27_armeabi-v7a.apk",
+                                     "size":  27545296,
+                                     "sha256":  "93d703dd4f2316034c29c8e6c32ad480460dd0f023555ab3b23c45ecb21697ad"
                                  },
                  "universal":  {
-                                   "file":  "app_v6.8.26_universal.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.26/app_v6.8.26_universal.apk",
-                                   "size":  40398940,
-                                   "sha256":  "caac7bc733c0c9f4c02bfd43209eca00573226b77d7fc717d8266c3d6b8d0a1f"
+                                   "file":  "app_v6.8.27_universal.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.27/app_v6.8.27_universal.apk",
+                                   "size":  40405626,
+                                   "sha256":  "7c6d2726a00d75ec0874f53172203e392f4485064a647dcd2501968ab6306385"
                                }
              }
 }
