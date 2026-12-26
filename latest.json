@@ -1,27 +1,27 @@
 {
-    "versionName":  "6.8.30",
-    "versionCode":  316,
-    "tag":  "v6.8.30",
-    "publishedAt":  "2026-12-26T16:36:04+08:00",
-    "changelog":  "通过自定义 LocalBringIntoViewSpec 彻底根治影视页与动漫页切换聚焦时页面整体自动上浮与顶栏重叠的问题；动漫页顶部 Hero 放大至 384dp 全幅沉浸背景并配右侧 272dp 完整原比例主海报，不再裁切人物",
+    "versionName":  "6.8.31",
+    "versionCode":  317,
+    "tag":  "v6.8.31",
+    "publishedAt":  "2026-12-26T17:10:11+08:00",
+    "changelog":  "修复影视页向下浏览后再按上键回到顶部无法显示 Hero 与导航栏的问题；修复首次进入动漫页时 Hero 顶部被截半截压住导航栏的问题；动漫页右侧主海报改为 0.71 原比例铺满圆角边框，消除上下透明空边",
     "apks":  {
                  "arm64-v8a":  {
-                                   "file":  "app_v6.8.30_arm64-v8a.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.30/app_v6.8.30_arm64-v8a.apk",
-                                   "size":  28188556,
-                                   "sha256":  "1d503748395753e09ed46adda7f17678823a0b0c80545890bef7b1dd1ff48e45"
+                                   "file":  "app_v6.8.31_arm64-v8a.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.31/app_v6.8.31_arm64-v8a.apk",
+                                   "size":  28188777,
+                                   "sha256":  "aa7e251e8bf36f41a4a5cc8a6dc82fd47b99d7cdece5ae13cb1e0dfb86fd3c1a"
                                },
                  "armeabi-v7a":  {
-                                     "file":  "app_v6.8.30_armeabi-v7a.apk",
-                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.30/app_v6.8.30_armeabi-v7a.apk",
-                                     "size":  27549479,
-                                     "sha256":  "2ff66aebaaeabd898662859f8a2ae110df149a3c762afb1a1cc761396ebfc0e8"
+                                     "file":  "app_v6.8.31_armeabi-v7a.apk",
+                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.31/app_v6.8.31_armeabi-v7a.apk",
+                                     "size":  27549701,
+                                     "sha256":  "43fa7627e7a1e3f312d6080c60e7d382fae7c4aa88730646b6f83e7cac89a89c"
                                  },
                  "universal":  {
-                                   "file":  "app_v6.8.30_universal.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.30/app_v6.8.30_universal.apk",
-                                   "size":  40409806,
-                                   "sha256":  "73703a544f75de7f693817caa63f70f651fc59a64e60f88e2249f67d80d354c1"
+                                   "file":  "app_v6.8.31_universal.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.31/app_v6.8.31_universal.apk",
+                                   "size":  40410034,
+                                   "sha256":  "04b13c9abb170e778ad599b0a480bde36c2a4b094a9d33b3c9d0cc0835a0a3bd"
                                }
              }
 }
