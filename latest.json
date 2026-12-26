@@ -1,27 +1,27 @@
 {
-    "versionName":  "6.8.25",
-    "versionCode":  311,
-    "tag":  "v6.8.25",
-    "publishedAt":  "2026-12-26T12:29:19+08:00",
-    "changelog":  "修复桌面切壁纸先变黑问题（默认关闭壁纸透底）并新增右上角电量显示开关；修复 N1 开代理/VPN 时详情页不播预告片；参考 ZenkaiTV 升级动漫 Tab 沉浸式 Hero 轮播与 20 集长番分组选集，播放器新增一键跳片头(+85s)；内置 TheNano Mihon 中文漫画仓库与拷贝漫画原生直连漫画书源",
+    "versionName":  "6.8.26",
+    "versionCode":  312,
+    "tag":  "v6.8.26",
+    "publishedAt":  "2026-12-26T13:23:55+08:00",
+    "changelog":  "深度优化 N1 等低配盒子影片详情页流畅度：SourceFinder 新增并发限流（低配 4 路），进详情页错峰 450ms 优先保障海报/演员/预告片加载，搜源回调 350ms 批量合并刷新防主线程掉帧，低配跳过进页自动全量测速",
     "apks":  {
                  "arm64-v8a":  {
-                                   "file":  "app_v6.8.25_arm64-v8a.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.25/app_v6.8.25_arm64-v8a.apk",
-                                   "size":  28176324,
-                                   "sha256":  "d387c7b1823ea58384a994944f4b76e81457146dbccde9e3d1430c2c000663d0"
+                                   "file":  "app_v6.8.26_arm64-v8a.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.26/app_v6.8.26_arm64-v8a.apk",
+                                   "size":  28177698,
+                                   "sha256":  "9ded7bcac37da80142ce0deb6eb28b79ab1ef3654b1c39b3df15a566a7fd6406"
                                },
                  "armeabi-v7a":  {
-                                     "file":  "app_v6.8.25_armeabi-v7a.apk",
-                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.25/app_v6.8.25_armeabi-v7a.apk",
-                                     "size":  27537239,
-                                     "sha256":  "6a3de1e7d07e0b7e50b3ff64aef0da985ed9180c04d50796583301f5abc7ab77"
+                                     "file":  "app_v6.8.26_armeabi-v7a.apk",
+                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.26/app_v6.8.26_armeabi-v7a.apk",
+                                     "size":  27538623,
+                                     "sha256":  "f2881651fc718ba69864e086dff30c1f87039b54753a668d97762ae25f353fe7"
                                  },
                  "universal":  {
-                                   "file":  "app_v6.8.25_universal.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.25/app_v6.8.25_universal.apk",
-                                   "size":  40397564,
-                                   "sha256":  "30681d390767dcda7e088cbe38c6e5c0aaa971d831d48a32ba02d443b6bb0ef2"
+                                   "file":  "app_v6.8.26_universal.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.26/app_v6.8.26_universal.apk",
+                                   "size":  40398940,
+                                   "sha256":  "caac7bc733c0c9f4c02bfd43209eca00573226b77d7fc717d8266c3d6b8d0a1f"
                                }
              }
 }
