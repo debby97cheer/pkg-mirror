@@ -1,13 +1,13 @@
 {
-    "versionName":  "1.0.11",
-    "versionCode":  12,
-    "tag":  "grandmatv-v1.0.11",
-    "publishedAt":  "2026-12-21T11:56:09+08:00",
-    "changelog":  "1. 央视切咪咕频道（CCTV11/12/14/15/17）秒切秒播：缓存展开后的子 01.m3u8 直链跳过 GSLB Master 二次跳转；2. 相邻台起播首片 TS 预取进本机内存（消费即释放），切台 10ms 吐出 2.5MB 首片；3. 起播亮屏阈值降至 500ms（保持播放后 12-30s 抗抖动大水池），开机静默预热全部 5 个咪咕台直链。",
+    "versionName":  "1.0.12",
+    "versionCode":  13,
+    "tag":  "grandmatv-v1.0.12",
+    "publishedAt":  "2026-12-26T10:32:57+08:00",
+    "changelog":  "接入咪咕直播 WeBox 脚本动态目录与双档签名协议（高清 2600034600 / 标清 2600037000），与原央视频、原咪咕及公开 IPv4 兜底池组成多层冗余，央视频原生频道异常时也可自动切咪咕无感兜底",
     "apk":  {
-                "file":  "grandmatv_v1.0.11.apk",
-                "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/grandmatv-v1.0.11/grandmatv_v1.0.11.apk",
-                "size":  1565291,
-                "sha256":  "1c8fd80c648cb5110c28cbc75f8fdf575cffc3c10fd45ac493310f52d6797e8b"
+                "file":  "grandmatv_v1.0.12.apk",
+                "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/grandmatv-v1.0.12/grandmatv_v1.0.12.apk",
+                "size":  1568371,
+                "sha256":  "a220debbc8aedc7b9695906977996e4c96f5b02331ff010ce909e18fb28eba73"
             }
 }
