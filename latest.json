@@ -1,27 +1,27 @@
 {
-    "versionName":  "6.8.23",
-    "versionCode":  309,
-    "tag":  "v6.8.23",
-    "publishedAt":  "2026-12-25T15:20:20+08:00",
-    "changelog":  "恢复导航栏上下左右自由移动，不再锁死；横屏与竖屏/手机模式各自独立保存位置微调，旋转或切换界面模式互不串扰也不会推出屏幕外",
+    "versionName":  "6.8.24",
+    "versionCode":  310,
+    "tag":  "v6.8.24",
+    "publishedAt":  "2026-12-26T10:33:11+08:00",
+    "changelog":  "新增三档设备性能自适应优化引擎（流畅省内存/均衡/高配全特效，自动按内存与CPU核数分级并在设置页支持手动切换）；升级 WeBox 直播脚本全分组拉取（支持咪咕直播央视/卫视等全部分组）；内置 MemoJav v1.8.1 与咪咕直播脚本并升级自动覆盖释放",
     "apks":  {
                  "arm64-v8a":  {
-                                   "file":  "app_v6.8.23_arm64-v8a.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.23/app_v6.8.23_arm64-v8a.apk",
-                                   "size":  28162512,
-                                   "sha256":  "c5a91154bdf585f620791eaece11dc641b15408bca1bdfcda0cddd61822c37b3"
+                                   "file":  "app_v6.8.24_arm64-v8a.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.24/app_v6.8.24_arm64-v8a.apk",
+                                   "size":  28167727,
+                                   "sha256":  "a9a5ae0a7221deb9603fd9fb33db88e22ca28c2a0aa3e0c7fc0af06b3ef8b5ea"
                                },
                  "armeabi-v7a":  {
-                                     "file":  "app_v6.8.23_armeabi-v7a.apk",
-                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.23/app_v6.8.23_armeabi-v7a.apk",
-                                     "size":  27523446,
-                                     "sha256":  "d3d581f69c2a777f01f8be87607c0fc24078b1a0a808be21b2fbec23e75e3d96"
+                                     "file":  "app_v6.8.24_armeabi-v7a.apk",
+                                     "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.24/app_v6.8.24_armeabi-v7a.apk",
+                                     "size":  27528661,
+                                     "sha256":  "a90a0e16f6cba890d09ac7f80e248465a1e4c1bc43d27caec9086000694b0b63"
                                  },
                  "universal":  {
-                                   "file":  "app_v6.8.23_universal.apk",
-                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.23/app_v6.8.23_universal.apk",
-                                   "size":  40383755,
-                                   "sha256":  "0068d90acb2933979310ab33142807b2ca3410a5a4336586b583f1d353e014b6"
+                                   "file":  "app_v6.8.24_universal.apk",
+                                   "url":  "https://github.com/debby97cheer/pkg-mirror/releases/download/v6.8.24/app_v6.8.24_universal.apk",
+                                   "size":  40388980,
+                                   "sha256":  "8da2805f9daed0817e5d94bf1b4396c5e9266448368737474ca91e4aa43c7e4f"
                                }
              }
 }
